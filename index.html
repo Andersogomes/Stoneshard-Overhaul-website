@@ -23,7 +23,7 @@ h3{font-size:28px;font-weight:600}
 p{margin:0 0 1em;max-width:70ch}
 .band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-nav{position:sticky;top:0;z-index:5;background:rgba(16,16,24,.95);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 nav .wrap{display:flex;gap:18px;align-items:center;padding-block:10px;overflow-x:auto}
 .x{font-family:Grenze,Georgia,serif}
@@ -48,7 +48,7 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 .letter .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,56px)}
 .letter blockquote{margin:0;font-size:19px;font-style:italic;color:var(--ink);border-left:3px solid var(--shard);padding-left:20px}
 .sign{font-family:"Grenze Gotisch",serif;font-size:30px;color:var(--gold);margin-top:10px}
-.feature{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,4vw,48px);align-items:center;padding-block:12px}
+.feature{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,4vw,48px);align-items:center;margin-top:18px;padding:clamp(16px,2vw,26px);background:var(--panel);border:1px solid var(--line);border-radius:2px;box-shadow:inset 0 0 0 2px var(--bg),inset 0 0 0 3px #2b2b3a}
 .cat:nth-of-type(even) .feature figure{order:2}
 .feature figure{margin:0}
 .feature figure a{display:block;border:1px solid var(--line)}
@@ -86,6 +86,7 @@ footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
 .cat-line{color:var(--gold);font-style:italic;font-size:19px}
 h4{font:700 26px/1.1 "Grenze Gotisch",Georgia,serif;margin:0 0 .4em;color:var(--ink)}
 .ver{font:15px Spectral,Georgia,serif;color:var(--dim);margin-left:4px}
+.feature h4{font-size:32px}
 .mod{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:start}
 .mod img{width:64px;height:64px;object-fit:contain}
 .mod h4{font-size:22px;margin-bottom:.25em}
