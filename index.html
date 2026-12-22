@@ -53,7 +53,7 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 .feature figure{margin:0}
 .feature video,.hero video{display:block;border:1px solid var(--line)}
 .star{border-color:var(--shard);background:linear-gradient(120deg,#231338,var(--panel) 60%);grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
-.star+.star figure{order:2}.star+.star{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.cat:nth-of-type(even) .star:not(.star+.star) figure{order:0}
+.cat .feature.star figure{order:0}.cat .feature.star.flip figure{order:2}.star.flip{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.feature h4 .mini{display:inline-block;width:64px;height:64px;vertical-align:middle;margin-right:14px}.feature figure img.pix{width:100%;height:auto}.feature figcaption a.cr{display:inline;border:0}
 .feature figure a{display:block;border:1px solid var(--line)}
 .feature figcaption{font-size:14px;color:var(--dim);margin-top:6px}
 .tag{display:inline-block;font-size:14px;color:var(--gold);border:1px solid var(--line);padding:2px 10px;border-radius:20px;margin:0 6px 10px 0}
@@ -117,7 +117,7 @@ html:has(.lb[open]){overflow:hidden}
 .forms .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
 .msg{margin:10px 0 0;color:var(--gold);min-height:1.5em}
 form[aria-disabled=true]{opacity:.55}
-@media(max-width:820px){.lb-stage{padding:0 8px}.lb-prev,.lb-next{top:auto;bottom:12px;transform:none}.lb-cap{padding:12px 72px 24px;min-height:84px}.brand span{display:none}.hero,.letter .wrap,.feature,.star+.star,.support .wrap{grid-template-columns:minmax(0,1fr)}.cat:nth-of-type(even) .feature figure,.cat .star+.star figure{order:0}.road div{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.lb-stage{padding:0 8px}.lb-prev,.lb-next{top:auto;bottom:12px;transform:none}.lb-cap{padding:12px 72px 24px;min-height:84px}.brand span{display:none}.hero,.letter .wrap,.feature,.star.flip,.support .wrap{grid-template-columns:minmax(0,1fr)}.cat:nth-of-type(even) .feature figure,.cat .feature.star.flip figure{order:0}.road div{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -195,7 +195,7 @@ form[aria-disabled=true]{opacity:.55}
         </ul>
         <p><a href="img/camo.jpg" data-cap="Camouflage: the tooltip shows your chance to stay hidden at each distance.">See your chance to stay hidden</a></p></div>
     </article>
-    <article class="feature star">
+    <article class="feature star flip">
       <figure><video src="img/shadows.mp4" poster="img/shadows_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Runa, dark and see-through, slips past monsters in a mine and attacks one from behind"></video><figcaption>Slipping past the monsters in a dark mine.</figcaption></figure>
       <div><h4>Hide in Shadows <span class="ver">part of Camouflage 1.4</span></h4>
         <ul>
@@ -204,11 +204,32 @@ form[aria-disabled=true]{opacity:.55}
           <li>You make half the noise, so you can choose your target.</li>
         </ul></div>
     </article>
-    <div class="grid">
-      <div class="card mod"><img class="pix" src="img/icons/spears.png" alt="" width="64" height="64"><div><h4>One-Handed Spears <span class="ver">1.1</span></h4><p>Spears in one hand, beside a shield or a torch. Thrown, they fly point first and can be picked up again.</p><a href="img/spear.gif" data-cap="One-Handed Spears: a throw at the camp dummy.">Watch a throw</a></div></div>
-      <div class="card mod"><img class="pix" src="img/icons/belt.png" alt="" width="64" height="64"><div><h4>Daggers &amp; Potions Belt <span class="ver">2.0</span></h4><p>An equipped belt gets its own slots for daggers, small axes and flasks. They take no room in the bag and show on your character.</p><a href="img/belts.png" data-cap="Daggers &amp; Potions Belt: belt slots, shown with six belt styles.">See the belt slots</a></div></div>
-      <div class="card mod"><img class="pix" src="img/icons/fire.png" alt="" width="64" height="64"><div><h4>Fire and Oil <span class="ver">1.2</span></h4><p>Soak an enemy in oil or strong spirits, and the first fire damage sets them ablaze: a spell, a trap, or a hit from a weapon enchanted with fire.</p></div></div>
-    </div>
+    <article class="feature star">
+      <figure><video src="img/spear.mp4" poster="img/spear_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="A spear thrown at a training dummy at the camp"></video><figcaption>A spear thrown at the camp dummy.</figcaption></figure>
+      <div><h4>One-Handed Spears <span class="ver">1.1</span></h4>
+        <ul>
+          <li>Hold a spear in one hand, beside a shield or a torch.</li>
+          <li>Throw it: it flies point first and hits hard.</li>
+          <li>Pick it up again and keep fighting.</li>
+        </ul></div>
+    </article>
+    <article class="feature star flip">
+      <figure><video src="img/belt.mp4" poster="img/belt_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Close-up of the belt slots under the inventory with two daggers, then two daggers thrown at a training dummy"></video><figcaption>The belt slots under your inventory, and two dagger throws.</figcaption></figure>
+      <div><h4>Daggers &amp; Potions Belt <span class="ver">2.0</span></h4>
+        <ul>
+          <li>An equipped belt gets its own slots for daggers, small axes and flasks.</li>
+          <li>They take no room in the bag.</li>
+          <li>What you carry on the belt shows on your character.</li>
+        </ul></div>
+    </article>
+    <article class="feature star">
+      <figure><video src="img/fire.mp4" poster="img/fire_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="A fire scroll cast in a field leaves flames burning on the ground"></video><figcaption>A fire scroll leaves flames behind. All it needs is something soaked in oil.</figcaption></figure>
+      <div><h4><img class="pix mini" src="img/icons/fire.png" alt="" width="48" height="48">Fire and Oil <span class="ver">1.2</span></h4>
+        <ul>
+          <li>Soak an enemy in oil or strong spirits.</li>
+          <li>The first fire damage sets them ablaze: a spell, a trap, or a hit from a weapon enchanted with fire.</li>
+        </ul></div>
+    </article>
   </section>
 
   <section class="cat" id="magic">
@@ -224,9 +245,15 @@ form[aria-disabled=true]{opacity:.55}
         </ul>
         <p><a href="img/scrolls.png" data-cap="Spell Scrolls: all 28 scrolls.">See all 28 scrolls</a></p></div>
     </article>
-    <div class="grid">
-      <div class="card mod"><img class="pix" src="img/icons/enchant.png" alt="" width="64" height="64"><div><h4>Enchant Scrolls <span class="ver">1.1</span></h4><p>Enchantment scrolls show the effect they give before you use them, and one in ten has two effects.</p><a href="img/enchant.jpg" data-cap="Enchant Scrolls: the effect is shown before you use it.">See it in game</a></div></div>
-    </div>
+    <article class="feature star">
+      <figure><video src="img/enchant_scrolls.mp4" poster="img/enchant_scrolls_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Hovering enchantment scrolls at the alchemist, each tooltip showing its effect"></video><figcaption>Every scroll tells you its effect before you buy it.</figcaption></figure>
+      <div><h4>Enchant Scrolls <span class="ver">1.1</span></h4>
+        <ul>
+          <li>Enchantment scrolls show the effect they give before you use them.</li>
+          <li>One in ten carries two effects. Look for the blue name.</li>
+          <li>Know if it is for a weapon, or for armour, a shield or jewellery.</li>
+        </ul></div>
+    </article>
   </section>
 
   <section class="cat" id="logistics">
@@ -239,12 +266,20 @@ form[aria-disabled=true]{opacity:.55}
           <li>Craft a Potion Box for 10 potions, flasks or herbs, or a Scroll Box for 24 scrolls, at the workbench.</li>
           <li>Every place is marked, so you see at a glance what is missing.</li>
         </ul>
-        <a href="img/boxart.png" data-cap="Potion and Scroll Boxes, open and closed."><img class="pix" src="img/boxart.png" alt="Potion and scroll boxes, open and closed" loading="lazy" width="936" height="216"></a></div>
+        <a href="img/boxart.png" data-cap="Potion and Scroll Boxes, open and closed."><img src="img/boxart.png" alt="Potion and scroll boxes, open and closed" loading="lazy" width="1600" height="400"></a></div>
+    </article>
+    <article class="feature star">
+      <figure><video src="img/rolled_hides.mp4" poster="img/rolled_hides_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Right clicking pelts and cloaks in the storage and rolling them up into small bundles"></video><figcaption>Bear and bison pelts, then cloaks, rolled up with a right click.</figcaption></figure>
+      <div><h4>Rolled Hides <span class="ver">1.4</span></h4>
+        <ul>
+          <li>Right click a big pelt or a cloak and choose Roll Up.</li>
+          <li>A rolled one takes far less space in the bag and the storage.</li>
+          <li>Unroll it whenever you need it. Nothing is lost.</li>
+        </ul></div>
     </article>
     <div class="grid">
       <div class="card mod"><img class="pix" src="img/icons/bags.png" alt="" width="64" height="64"><div><h4>Money Bag Labels <span class="ver">1.6</span></h4><p>Label money bags and caskets. A labelled bag collects only its own kind of valuables, by itself.</p><a href="img/bags.jpg" data-cap="Money Bag Labels: labelled bags in the caravan storage.">See it in game</a></div></div>
       <div class="card mod"><img class="pix" src="img/icons/reorder.png" alt="" width="64" height="64"><div><h4>Reorder by Type <span class="ver">1.2</span></h4><p>The caravan's reorder button sorts every tab by type: Sell, Supplies, Gear and Treasures.</p></div></div>
-      <div class="card mod"><img class="pix" src="img/icons/hides.png" alt="" width="64" height="64"><div><h4>Rolled Hides <span class="ver">1.4</span></h4><p>Roll up big hides and cloaks to save space.</p></div></div>
       <div class="card mod"><img class="pix" src="img/icons/usebags.png" alt="" width="64" height="64"><div><h4>Use From Bags <span class="ver">1.1</span></h4><p>Use and throw items straight from an open backpack.</p></div></div>
       <div class="card mod"><img class="pix" src="img/icons/rotate.png" alt="" width="64" height="64"><div><h4>Rotate Items <span class="ver">1.2</span></h4><p>Press Q while dragging to turn an item on its side.</p></div></div>
     </div>
@@ -280,8 +315,15 @@ form[aria-disabled=true]{opacity:.55}
           <li>New visitors every day. Rain keeps most of them away, and a storm keeps all of them away.</li>
         </ul></div>
     </article>
+    <article class="feature star">
+      <figure><a href="img/venemist_tavern.png" data-cap="Venemist the Occultist at the Brynn docks tavern. Picture: Stoneshard wiki."><img class="pix" src="img/venemist_tavern.png" alt="Venemist, an old bearded man in a green cap, sitting at a tavern table" loading="lazy" width="314" height="266"></a><figcaption>Venemist at the docks tavern. Picture: <a class="cr" href="https://stoneshard.com/wiki/Venemist">Stoneshard wiki</a>.</figcaption></figure>
+      <div><h4><img class="pix mini" src="img/icons/venemist.png" alt="" width="48" height="48">Venemist the Occultist <span class="ver">1.0</span></h4>
+        <ul>
+          <li>Once his story is done, he stays at the Brynn docks tavern and trades.</li>
+          <li>Now and then he has a Draught of Forgetting, which resets your skills.</li>
+        </ul></div>
+    </article>
     <div class="grid">
-      <div class="card mod"><img class="pix" src="img/icons/venemist.png" alt="" width="64" height="64"><div><h4>Venemist the Occultist <span class="ver">1.0</span></h4><p>Once his story is done he stays at the Brynn docks tavern and trades, now and then a Draught of Forgetting that resets your skills.</p></div></div>
       <div class="card mod"><img class="pix" src="img/icons/esc.png" alt="" width="64" height="64"><div><h4>Esc Goodbye <span class="ver">1.0</span></h4><p>ESC ends a conversation, but only when the last answer is a goodbye.</p></div></div>
     </div>
   </section>
@@ -312,7 +354,10 @@ form[aria-disabled=true]{opacity:.55}
     <div class="char">
       <a href="img/vexlit_select.jpg" data-cap="Vexlit in the Select Character window."><img src="img/vexlit_select.jpg" alt="Vexlit in the Select Character window, with his stats, trait, affinities and story" loading="lazy" width="1508" height="1050"></a>
       <h3>Vexlit, the last <span class="x">x</span>vart</h3>
-      <p>The nephew of Nexlit, chief of the xvart village, and one of the last of his kind. Old Grekk got him out alive, and the caravan crew are the survivors. Towns do not want him.</p>
+      <p><b>He survived the day the adventurers of Baldur's Gate wiped out his village.</b></p>
+      <p>Vexlit grew up in the Hollow, a village of mud huts and stolen cows in the hills south of Baldur's Gate, where his uncle Nexlit was chief. One morning six adventurers walked in. Nobody had sent them. The xvarts ran at them with rusty swords, and the six cut them down, searched the huts, and left with eleven coins and a candle.</p>
+      <p>Nexlit fell first. Old Grekk, a trader who knew every road out of the hills, grabbed young Vexlit by the arm and did not let go until the smoke was far behind them. On the road they found three more who had run: Snikk, Mirga and Borz.</p>
+      <p>Now they are your caravan, starting again in Aldor with a cart and a human banner. The towns call him the Last Xvart, and they do not want him inside. He still remembers all six faces.</p>
       <ul>
         <li>Sword, shield and spears, and his own recorded voice: "Ataaaack!", a goblin laugh, and a few words for the humans he fights.</li>
         <li>Raxivort's Favour grows the longer he stays out of towns and the more humans fall.</li>
@@ -323,10 +368,13 @@ form[aria-disabled=true]{opacity:.55}
     <div class="char">
       <a href="img/runa_select.jpg" data-cap="Runa in the Select Character window."><img src="img/runa_select.jpg" alt="Runa in the Select Character window, with her stats, trait, affinities and story" loading="lazy" width="1508" height="1050"></a>
       <h3>Runa, the poacher</h3>
-      <p>A poacher with two daggers, and a pagan idol of her own: buy the statue from the Skadian trader in Brynn and raise it at the camp.</p>
+      <p><b>Hunted for deaths she did not cause.</b></p>
+      <p>Runa grew up hungry in the forests of Skadia, where every deer belonged to a lord. So she learned to take what she needed: walk without a sound, set a snare in the dark, finish the work with a knife.</p>
+      <p>One winter the lord sent his wardens after her. They followed her tracks deep into the snow, and a great bear found them first. None of them came home. Runa could have run. Instead she waited two nights for the bear and killed it, a dagger in each hand. She still wears its hide.</p>
+      <p>The lord did not believe in the bear. To him, a poacher had murdered his men, and he put a price on her head. Runa crossed the border into Aldor, where nobody knows her name and the war leaves plenty of work for a quiet pair of knives.</p>
       <ul>
-        <li>Fights with a dagger in each hand.</li>
-        <li>Her idol gives the Skald's Song instead of the usual shrine.</li>
+        <li>Fights with a dagger in each hand, and grows stronger with every troll, gulon and moose she brings down.</li>
+        <li>She keeps the old faith of the north. Buy a carved idol from the Skadian trader in Brynn and raise it at the camp for the Skald's Song.</li>
       </ul>
     </div>
   </div>
