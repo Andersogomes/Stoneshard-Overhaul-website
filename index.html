@@ -123,6 +123,10 @@ form[aria-disabled=true]{opacity:.55}
 .beer:focus-visible{outline:3px solid #fff;outline-offset:3px}
 footer.band{padding-bottom:96px}
 @media print{.beer{display:none}}
+.verren{width:140px;height:152px;margin:0 84px -44px auto;position:relative;z-index:1;pointer-events:none;background:url(img/verren_beer.png) 0 0/4480px 152px no-repeat;image-rendering:pixelated;animation:sip 4s steps(32) infinite}
+@media (max-width:480px){.verren{margin-right:44px}}
+@keyframes sip{to{background-position-x:-4480px}}
+@media (prefers-reduced-motion:reduce){.verren{animation:none}}
 </style>
 </head>
 <body>
@@ -478,6 +482,7 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
     <p class="note">Donations go through Buy Me a Coffee. The download link is added when the pack goes public.</p>
   </div>
   <div class="tiers">
+    <div class="verren" role="img" aria-label="Verren, as a xvart, sitting and drinking a beer"></div>
     <div class="tier"><span>A round at the tavern</span><b>€3</b></div>
     <div class="tier"><span>A sack of salted meat</span><b>€6</b></div>
     <div class="tier"><span>A new caravan upgrade</span><b>€15</b></div>
