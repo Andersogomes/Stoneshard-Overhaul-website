@@ -51,6 +51,9 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 .feature{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,4vw,48px);align-items:center;margin-top:18px;padding:clamp(16px,2vw,26px);background:var(--panel);border:1px solid var(--line);border-radius:2px;box-shadow:inset 0 0 0 2px var(--bg),inset 0 0 0 3px #2b2b3a}
 .cat:nth-of-type(even) .feature figure{order:2}
 .feature figure{margin:0}
+.feature video,.hero video{display:block;border:1px solid var(--line)}
+.star{border-color:var(--shard);background:linear-gradient(120deg,#231338,var(--panel) 60%);grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.star+.star figure{order:2}.star+.star{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.cat:nth-of-type(even) .star:not(.star+.star) figure{order:0}
 .feature figure a{display:block;border:1px solid var(--line)}
 .feature figcaption{font-size:14px;color:var(--dim);margin-top:6px}
 .tag{display:inline-block;font-size:14px;color:var(--gold);border:1px solid var(--line);padding:2px 10px;border-radius:20px;margin:0 6px 10px 0}
@@ -114,7 +117,7 @@ html:has(.lb[open]){overflow:hidden}
 .forms .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
 .msg{margin:10px 0 0;color:var(--gold);min-height:1.5em}
 form[aria-disabled=true]{opacity:.55}
-@media(max-width:820px){.lb-stage{padding:0 8px}.lb-prev,.lb-next{top:auto;bottom:12px;transform:none}.lb-cap{padding:12px 72px 24px;min-height:84px}.brand span{display:none}.hero,.letter .wrap,.feature,.support .wrap{grid-template-columns:minmax(0,1fr)}.cat:nth-of-type(even) .feature figure{order:0}.road div{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.lb-stage{padding:0 8px}.lb-prev,.lb-next{top:auto;bottom:12px;transform:none}.lb-cap{padding:12px 72px 24px;min-height:84px}.brand span{display:none}.hero,.letter .wrap,.feature,.star+.star,.support .wrap{grid-template-columns:minmax(0,1fr)}.cat:nth-of-type(even) .feature figure,.cat .star+.star figure{order:0}.road div{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -129,7 +132,7 @@ form[aria-disabled=true]{opacity:.55}
     <div class="facts"><div>26<span>gameplay mods in one pack</span></div><div>2<span>bonus playable characters</span></div><div>2,000+<span>hours played by the author</span></div></div>
     <p><a class="btn" href="#support">Support the project</a> <a class="btn ghost" href="#modules">See every module</a></p>
   </div>
-  <figure><a href="img/hero.jpg" data-cap="The caravan camp."><img src="img/hero.jpg" alt="The caravan camp in daylight, with tents, wagons and the crew" width="1280" height="720"></a></figure>
+  <figure><video src="img/hero.mp4" poster="img/hero_poster.jpg" autoplay muted loop playsinline width="1280" height="720" aria-label="Short clips of the modules: camouflage, fishing, one-handed spears, hiding in shadows, spell scrolls and boxes"></video></figure>
 </div></header>
 
 <section class="band letter" id="letter"><div class="wrap">
@@ -157,13 +160,13 @@ form[aria-disabled=true]{opacity:.55}
 <section class="band" id="modules"><div class="wrap">
   <h2>The modules</h2>
   <p>Twenty-six mods in seven groups. Each one is small on its own. Together they change how a run feels between the fights.</p>
-  <div class="cats" role="navigation" aria-label="Module categories"><a href="#survival">Survival <i>5</i></a><a href="#combat">Combat &amp; Stealth <i>4</i></a><a href="#magic">Scrolls &amp; Magic <i>2</i></a><a href="#logistics">Logistics <i>6</i></a><a href="#loot">Loot &amp; Repair <i>4</i></a><a href="#social">Social <i>3</i></a><a href="#ui">UI &amp; Stats <i>2</i></a></div>
+  <div class="cats" role="navigation" aria-label="Module categories"><a href="#survival">Survival <i>4</i></a><a href="#combat">Combat &amp; Stealth <i>4</i></a><a href="#magic">Scrolls &amp; Magic <i>2</i></a><a href="#logistics">Logistics <i>6</i></a><a href="#loot">Loot &amp; Repair <i>4</i></a><a href="#social">Social <i>3</i></a><a href="#ui">UI &amp; Stats <i>3</i></a></div>
 
   <section class="cat" id="survival">
     <h3 class="cat-name">Survival</h3>
     <p class="cat-line">Live off the land, and make the road between contracts worth walking.</p>
     <article class="feature">
-      <figure><video src="img/fishing.mp4" poster="img/fishing_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Lightning fishing: a Jolt stuns the fish and they float up"></video><figcaption>Lightning fishing: a Jolt into the water, and stunned fish float up.</figcaption></figure>
+      <figure><video src="img/fishing.mp4" poster="img/fishing_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Three ways to fish: casting a rod, whole fish floating by the shore, and casting a net"></video><figcaption>Fishing with a rod, whole fish floating by the shore, and casting a net.</figcaption></figure>
       <div><h4>Fishing <span class="ver">1.10</span></h4>
         <ul>
           <li>Right click water with a rod or a hunting net. 18 catches, using fish the developers drew and never used.</li>
@@ -175,7 +178,6 @@ form[aria-disabled=true]{opacity:.55}
     <div class="grid">
       <div class="card mod"><img class="pix" src="img/icons/tripod.png" alt="" width="64" height="64"><div><h4>Smoking Tripod <span class="ver">1.3</span></h4><p>Build a smoker over any campfire from three sticks and a rope or thread. Smoked meat and fish keep for the road.</p><a href="img/smoke.jpg" data-cap="Smoking Tripod: Meat Smoking at a campfire.">See it in game</a></div></div>
       <div class="card mod"><img class="pix" src="img/icons/camping.png" alt="" width="64" height="64"><div><h4>Camping <span class="ver">1.4</span></h4><p>Reusable bedrolls, a small one for the bag and a comfortable one for camp. In need, a cloak is enough to sleep outdoors.</p><a href="img/bedroll.jpg" data-cap="Camping: the Small Bedroll recipe.">See it in game</a></div></div>
-      <div class="card mod"><img class="pix" src="img/icons/skin.png" alt="" width="64" height="64"><div><h4>Skin Corpses <span class="ver">1.0</span></h4><p>Right click a dead animal beside you and skin it, with the Butchering skill.</p></div></div>
       <div class="card mod"><img class="pix" src="img/icons/trees.png" alt="" width="64" height="64"><div><h4>Dried Trees <span class="ver">1.0</span></h4><p>Every kind of dried tree can be broken into sticks.</p></div></div>
     </div>
   </section>
@@ -183,19 +185,29 @@ form[aria-disabled=true]{opacity:.55}
   <section class="cat" id="combat">
     <h3 class="cat-name">Combat &amp; Stealth</h3>
     <p class="cat-line">More ways to win a fight, or to never start it.</p>
-    <article class="feature">
-      <figure><a href="img/camo.jpg"><img src="img/camo.jpg" alt="The Camouflage skill tooltip" loading="lazy" width="1280" height="720"></a><figcaption>The Camouflage skill.</figcaption></figure>
+    <article class="feature star">
+      <figure><video src="img/camo.mp4" poster="img/camo_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Runa turns into a bush, walks up to a herd of bison and attacks"></video><figcaption>Turn into a bush, walk up to the herd, and strike first.</figcaption></figure>
       <div><h4>Camouflage <span class="ver">1.4</span></h4>
         <ul>
-          <li>Two new skills for every character: disguise yourself, or hide in shadows.</li>
-          <li>Become a bush, a barrel or an urn, whatever fits the place.</li>
-          <li>The tooltip shows your chance to stay hidden at each distance.</li>
+          <li>A new skill for every character: become a bush, a barrel or an urn, whatever fits the place.</li>
+          <li>Walk right past enemies. Each one has to beat your Perception to notice you.</li>
+          <li>Stand still and you are even harder to spot. Attacking ends the disguise.</li>
+        </ul>
+        <p><a href="img/camo.jpg" data-cap="Camouflage: the tooltip shows your chance to stay hidden at each distance.">See your chance to stay hidden</a></p></div>
+    </article>
+    <article class="feature star">
+      <figure><video src="img/shadows.mp4" poster="img/shadows_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Runa, dark and see-through, slips past monsters in a mine and attacks one from behind"></video><figcaption>Slipping past the monsters in a dark mine.</figcaption></figure>
+      <div><h4>Hide in Shadows <span class="ver">part of Camouflage 1.4</span></h4>
+        <ul>
+          <li>A second skill, made for moving through the dark. You turn into a shadow for 30 turns.</li>
+          <li>Best at night and in dungeons. Daylight, torches and fires give you away.</li>
+          <li>You make half the noise, so you can choose your target.</li>
         </ul></div>
     </article>
     <div class="grid">
-      <div class="card mod"><img class="pix" src="img/icons/spears.png" alt="" width="64" height="64"><div><h4>Spears <span class="ver">1.1</span></h4><p>Spears in one hand, beside a shield or a torch. Thrown, they fly point first and can be picked up again.</p></div></div>
-      <div class="card mod"><img class="pix" src="img/icons/belt.png" alt="" width="64" height="64"><div><h4>Dagger Belt <span class="ver">2.0</span></h4><p>An equipped belt gets its own slots for daggers, small axes and flasks. They take no room in the bag and show on your character.</p><a href="img/belts.png" data-cap="Dagger Belt: belt slots, shown with six belt styles.">See the belt slots</a></div></div>
-      <div class="card mod"><img class="pix" src="img/icons/fire.png" alt="" width="64" height="64"><div><h4>Fire and Oil <span class="ver">1.2</span></h4><p>Soak an enemy in oil or strong spirits, and the first fire damage sets them ablaze: a spell, a trap, or a hit from a weapon enchanted with fire. Beer, mead and wine put it out.</p></div></div>
+      <div class="card mod"><img class="pix" src="img/icons/spears.png" alt="" width="64" height="64"><div><h4>One-Handed Spears <span class="ver">1.1</span></h4><p>Spears in one hand, beside a shield or a torch. Thrown, they fly point first and can be picked up again.</p><a href="img/spear.gif" data-cap="One-Handed Spears: a throw at the camp dummy.">Watch a throw</a></div></div>
+      <div class="card mod"><img class="pix" src="img/icons/belt.png" alt="" width="64" height="64"><div><h4>Daggers &amp; Potions Belt <span class="ver">2.0</span></h4><p>An equipped belt gets its own slots for daggers, small axes and flasks. They take no room in the bag and show on your character.</p><a href="img/belts.png" data-cap="Daggers &amp; Potions Belt: belt slots, shown with six belt styles.">See the belt slots</a></div></div>
+      <div class="card mod"><img class="pix" src="img/icons/fire.png" alt="" width="64" height="64"><div><h4>Fire and Oil <span class="ver">1.2</span></h4><p>Soak an enemy in oil or strong spirits, and the first fire damage sets them ablaze: a spell, a trap, or a hit from a weapon enchanted with fire.</p></div></div>
     </div>
   </section>
 
@@ -227,7 +239,7 @@ form[aria-disabled=true]{opacity:.55}
           <li>Craft a Potion Box for 10 potions, flasks or herbs, or a Scroll Box for 24 scrolls, at the workbench.</li>
           <li>Every place is marked, so you see at a glance what is missing.</li>
         </ul>
-        <a href="img/boxart.png" data-cap="Potion and Scroll Boxes, open and closed."><img class="pix" src="img/boxart.png" alt="Potion and scroll boxes, open and closed" loading="lazy" width="1500" height="250"></a></div>
+        <a href="img/boxart.png" data-cap="Potion and Scroll Boxes, open and closed."><img class="pix" src="img/boxart.png" alt="Potion and scroll boxes, open and closed" loading="lazy" width="936" height="216"></a></div>
     </article>
     <div class="grid">
       <div class="card mod"><img class="pix" src="img/icons/bags.png" alt="" width="64" height="64"><div><h4>Money Bag Labels <span class="ver">1.6</span></h4><p>Label money bags and caskets. A labelled bag collects only its own kind of valuables, by itself.</p><a href="img/bags.jpg" data-cap="Money Bag Labels: labelled bags in the caravan storage.">See it in game</a></div></div>
@@ -287,6 +299,7 @@ form[aria-disabled=true]{opacity:.55}
         </ul></div>
     </article>
     <div class="grid">
+      <div class="card mod"><img class="pix" src="img/icons/skin.png" alt="" width="64" height="64"><div><h4>Right Click to Skin <span class="ver">1.0</span></h4><p>Right click a dead animal beside you and skin it, with the Butchering skill.</p></div></div>
       <div class="card mod"><img class="pix" src="img/icons/worn.png" alt="" width="64" height="64"><div><h4>Worn Item Names <span class="ver">1.1</span></h4><p>Common items on the ground below half durability show their name in grey. Magic items keep their color.</p></div></div>
     </div>
   </section>
@@ -432,7 +445,7 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
 <script>
 {
   const box = document.querySelector(".lb"), pic = box.querySelector("img"), cap = box.querySelector(".lb-cap"), count = box.querySelector(".lb-count"), stage = box.querySelector(".lb-stage");
-  const links = [...document.querySelectorAll("a[href]")].filter(a => /^img\/.+\.(jpe?g|png)$/i.test(a.getAttribute("href")));
+  const links = [...document.querySelectorAll("a[href]")].filter(a => /^img\/.+\.(jpe?g|png|gif)$/i.test(a.getAttribute("href")));
   let at = 0;
   const show = i => {
     at = (i + links.length) % links.length;
@@ -482,7 +495,7 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
   addEventListener("scroll", mark, { passive: true }); mark();
 }
 </script>
-<script>document.getElementById("copyPrompt").addEventListener("click",function(){var b=this;navigator.clipboard.writeText(document.getElementById("agentPrompt").textContent).then(function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy the prompt"},2000)})})</script>
+<script>if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.querySelectorAll("video[autoplay]").forEach(function(v){v.removeAttribute("autoplay");v.pause();v.controls=true})</script><script>document.getElementById("copyPrompt").addEventListener("click",function(){var b=this;navigator.clipboard.writeText(document.getElementById("agentPrompt").textContent).then(function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy the prompt"},2000)})})</script>
 <script>
 {
   const URL_ = "https://jxtpplhkmaggdwuyeyiw.supabase.co", KEY = "sb_publishable__2OhNp1Uc7X8S8G_0NZnfw_Xwgv3DIC";
