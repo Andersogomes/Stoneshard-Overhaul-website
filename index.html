@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stoneshard Overhaul: 26 free mods and 2 new characters</title>
+<title>Stoneshard Overhaul: 30 free mods and 2 new characters</title>
 <meta name="description" content="A free fan-made mod pack for Stoneshard: fishing, camouflage, spell scrolls, smoked meat, combat stats and two new characters. Download and install guide.">
 <link rel="canonical" href="https://xvarts.github.io/Stoneshard-Overhaul-website/">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -13,25 +13,25 @@
 <meta property="og:site_name" content="Stoneshard Overhaul">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://xvarts.github.io/Stoneshard-Overhaul-website/">
-<meta property="og:title" content="Stoneshard Overhaul: 26 free mods and 2 new characters">
+<meta property="og:title" content="Stoneshard Overhaul: 30 free mods and 2 new characters">
 <meta property="og:description" content="A free fan-made mod pack for Stoneshard: fishing, camouflage, spell scrolls, smoked meat, combat stats and two new characters. Download and install guide.">
 <meta property="og:image" content="https://xvarts.github.io/Stoneshard-Overhaul-website/img/share.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Stoneshard Overhaul: 26 free mods, 2 new characters, with the portraits of Vexlit and Runa">
+<meta property="og:image:alt" content="Stoneshard Overhaul: 30 free mods, 2 new characters, with the portraits of Vexlit and Runa">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Stoneshard Overhaul: 26 free mods and 2 new characters">
+<meta name="twitter:title" content="Stoneshard Overhaul: 30 free mods and 2 new characters">
 <meta name="twitter:description" content="A free fan-made mod pack for Stoneshard: fishing, camouflage, spell scrolls, smoked meat, combat stats and two new characters. Download and install guide.">
 <meta name="twitter:image" content="https://xvarts.github.io/Stoneshard-Overhaul-website/img/share.jpg">
 <link rel="apple-touch-icon" href="img/touch-icon.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://xvarts.github.io/Stoneshard-Overhaul-website/#site","url":"https://xvarts.github.io/Stoneshard-Overhaul-website/","name":"Stoneshard Overhaul","description":"A free fan-made mod pack for Stoneshard: fishing, camouflage, spell scrolls, smoked meat, combat stats and two new characters. Download and install guide.","inLanguage":"en"},
-{"@type":"SoftwareApplication","name":"Stoneshard Overhaul","url":"https://xvarts.github.io/Stoneshard-Overhaul-website/","image":"https://xvarts.github.io/Stoneshard-Overhaul-website/img/share.jpg","description":"A free fan-made mod pack for Stoneshard: fishing, camouflage, spell scrolls, smoked meat, combat stats and two new characters. Download and install guide.","applicationCategory":"GameApplication","operatingSystem":"Windows","softwareVersion":"1.15","downloadUrl":"https://xvarts.github.io/Stoneshard-Overhaul-website/download/Stoneshard-Overhaul-latest.zip","author":{"@type":"Person","name":"Xvart"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
+{"@type":"SoftwareApplication","name":"Stoneshard Overhaul","url":"https://xvarts.github.io/Stoneshard-Overhaul-website/","image":"https://xvarts.github.io/Stoneshard-Overhaul-website/img/share.jpg","description":"A free fan-made mod pack for Stoneshard: fishing, camouflage, spell scrolls, smoked meat, combat stats and two new characters. Download and install guide.","applicationCategory":"GameApplication","operatingSystem":"Windows","softwareVersion":"1.17","downloadUrl":"https://xvarts.github.io/Stoneshard-Overhaul-website/download/Stoneshard-Overhaul-latest.zip","author":{"@type":"Person","name":"Xvart"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
 ]}
 </script>
-<meta name="claude:search" content="A devlog-style landing page for Stoneshard Overhaul, a fan-made pack of 26 gameplay mods and two playable characters for the game Stoneshard. It shows in-game screenshots of each module, a letter from the author, install steps and a section to support the project with a donation. Dark blue-violet stone look with purple and gold accents, like the game's own menus.">
+<meta name="claude:search" content="A devlog-style landing page for Stoneshard Overhaul, a fan-made pack of 30 gameplay mods and two playable characters for the game Stoneshard. It shows in-game screenshots of each module, a letter from the author, install steps and a section to support the project with a donation. Dark blue-violet stone look with purple and gold accents, like the game's own menus.">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600;700&family=Grenze:wght@600;700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -80,7 +80,8 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 .feature figure{margin:0}
 .feature video,.hero video{display:block;border:1px solid var(--line)}
 .star{border-color:var(--shard);background:linear-gradient(120deg,#231338,var(--panel) 60%);grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
-.cat .feature.star figure{order:0}.cat .feature.star.flip figure{order:2}.star.flip{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.feature h4 .mini{display:inline-block;width:64px;height:64px;vertical-align:middle;margin-right:14px}.feature figure img.pix{width:100%;height:auto}.feature figcaption a.cr{display:inline;border:0}
+.star.plain{border-color:var(--line);background:var(--panel)}
+.cat .feature.star figure{order:0}.cat .feature.star.flip figure{order:2}.star.flip{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.feature h4 .mini{display:block;width:auto;height:80px;margin:0 0 12px}.feature figure img.pix{width:100%;height:auto}.feature figcaption a.cr{display:inline;border:0}
 .feature figure a{display:block;border:1px solid var(--line)}
 .clips figure{margin:0}.clips video{display:block;width:100%;height:auto;border:1px solid var(--line)}.clips figcaption,.feature figcaption{font-size:14px;color:var(--dim);margin-top:6px}
 .tag{display:inline-block;font-size:14px;color:var(--gold);border:1px solid var(--line);padding:2px 10px;border-radius:20px;margin:0 6px 10px 0}
@@ -119,8 +120,8 @@ footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
 h4{font:700 26px/1.1 "Grenze Gotisch",Georgia,serif;margin:0 0 .4em;color:var(--ink)}
 .ver{font:15px Spectral,Georgia,serif;color:var(--dim);margin-left:4px}
 .feature h4{font-size:32px}
-.mod{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:start}
-.mod img{width:64px;height:64px;object-fit:contain}
+.mod{display:block}
+.mod>img{display:block;width:auto;height:80px;margin:0 0 12px}
 .mod h4{font-size:22px;margin-bottom:.25em}
 .mod a{display:inline-block;margin-top:6px;font-size:15px}
 .prompt{white-space:pre-wrap;background:var(--panel);border:1px solid var(--line);border-radius:2px;padding:16px;font:14px/1.5 Consolas,monospace;color:var(--ink);max-width:90ch;overflow-x:auto}
@@ -168,12 +169,12 @@ footer.band{padding-bottom:96px}
   <div>
     <p class="logo"><img class="pix" src="img/shard.png" alt="" width="54" height="108"><span>Stoneshard<br>Overhaul</span></p>
     <p class="kicker">Devlog #1 · a fan project for Stoneshard</p>
-    <h1>Twenty-six mods from one mercenary who never left Aldor</h1>
+    <h1>Thirty mods from one mercenary who never left Aldor</h1>
     <p class="lead">Greetings, mercenaries! Stoneshard Overhaul is a free pack of gameplay mods that fills the quiet moments of a run: fishing at the harbor, smoking meat over a campfire, a fair stall at your caravan, spell scrolls that bite back, and two new characters to play.</p>
-    <div class="facts"><div>26<span>gameplay mods in one pack</span></div><div>2<span>bonus playable characters</span></div><div>2,000+<span>hours played by the author</span></div></div>
+    <div class="facts"><div>30<span>gameplay mods in one pack</span></div><div>2<span>bonus playable characters</span></div><div>2,000+<span>hours played by the author</span></div></div>
     <p><a class="btn" href="#support">Support the project</a> <a class="btn ghost" href="#modules">See every module</a></p>
   </div>
-  <figure><video src="img/hero2.mp4" poster="img/hero2_poster.jpg" autoplay muted loop playsinline width="1280" height="720" aria-label="Short clips of the modules: camouflage, fishing, one-handed spears, lightning fishing, hiding in shadows, a spell scroll, a potion box, the caravan fair and Venemist"></video></figure>
+  <figure><video src="img/hero3.mp4" poster="img/hero3_poster.jpg" autoplay muted loop playsinline width="1280" height="720" aria-label="Short clips of the modules: a scroll used from the inventory and its lightning, a thrown spear, an ambush from the shadows, fishing with rod, net and lightning, a tent by the campfire, the caravan fair, a skill reset, camouflage and rotating items"></video></figure>
 </div></header>
 
 <section class="band letter" id="letter"><div class="wrap">
@@ -190,7 +191,7 @@ footer.band{padding-bottom:96px}
     <h3>What this pack is</h3>
     <ul>
       <li>Made for the Steam <b>modbranch</b> version of Stoneshard (0.9.4.25-vm), loaded with <a href="https://github.com/ModShardTeam/ModShardLauncher">ModShardLauncher</a>.</li>
-      <li>One mod, <b>Stoneshard Overhaul</b>, with all 26 gameplay modules inside, plus two separate character mods.</li>
+      <li>One mod, <b>Stoneshard Overhaul</b>, with all 30 gameplay modules inside, plus two separate character mods.</li>
       <li>Built to feel like the base game: the game's own sprites, sounds and menus wherever possible.</li>
       <li>Free. It needs your own copy of Stoneshard; no game files are shared.</li>
       <li>A test version: back up your saves before you try it.</li>
@@ -200,15 +201,15 @@ footer.band{padding-bottom:96px}
 
 <section class="band" id="modules"><div class="wrap">
   <h2>The modules</h2>
-  <p>Twenty-six mods in seven groups. Each one is small on its own. Together they change how a run feels between the fights.</p>
-  <div class="cats" role="navigation" aria-label="Module categories"><a href="#survival">Survival <i>4</i></a><a href="#combat">Combat &amp; Stealth <i>4</i></a><a href="#magic">Scrolls &amp; Magic <i>2</i></a><a href="#logistics">Logistics <i>6</i></a><a href="#loot">Loot &amp; Repair <i>4</i></a><a href="#social">Social <i>3</i></a><a href="#ui">UI &amp; Stats <i>3</i></a></div>
+  <p>Thirty mods in seven groups. Each one is small on its own. Together they change how a run feels between the fights.</p>
+  <div class="cats" role="navigation" aria-label="Module categories"><a href="#survival">Survival <i>4</i></a><a href="#combat">Combat &amp; Stealth <i>5</i></a><a href="#magic">Scrolls &amp; Magic <i>2</i></a><a href="#logistics">Logistics <i>6</i></a><a href="#loot">Loot &amp; Repair <i>4</i></a><a href="#social">Social <i>5</i></a><a href="#ui">UI &amp; Stats <i>4</i></a></div>
 
   <section class="cat" id="survival">
     <h3 class="cat-name">Survival</h3>
     <p class="cat-line">Live off the land, and make the road between contracts worth walking.</p>
-    <article class="feature">
+    <article class="feature star">
       <figure><video src="img/fishing2.mp4" poster="img/fishing2_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Runa fishes from a dock with a rod and lands a sockeye salmon, casts a net, then stuns fish with lightning by the shore"></video><figcaption>A salmon on the rod, a cast of the net, and lightning that leaves fish floating by the shore.</figcaption></figure>
-      <div><h4>Fishing <span class="ver">1.12</span></h4>
+      <div><h4><img class="mini pix" src="img/icons/fishing.png" alt="" width="57" height="80">Fishing <span class="ver">1.14</span></h4>
         <ul>
           <li>Right click water with a rod or a hunting net. 18 catches, using fish the developers drew and never used.</li>
           <li>Dig for worms with a shovel in hand, catch insects, or cut fish into bait.</li>
@@ -216,24 +217,71 @@ footer.band{padding-bottom:96px}
           <li>With a knife, slice raw fish into sashimi: better for morale than a raw chunk.</li>
         </ul></div>
     </article>
-    <div class="grid clips">
-      <figure><video src="img/roast.mp4" poster="img/roast_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="A cod, a lobster and a shad put on the fire and roasted whole"></video><figcaption>Fishing: the catch roasted whole over the fire.</figcaption></figure>
-      <figure><video src="img/bedroll.mp4" poster="img/bedroll_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="A Small Bedroll crafted from cloth, straw and thread, then set up on the grass and slept in"></video><figcaption>Camping: a Small Bedroll, crafted, set up and slept in.</figcaption></figure>
-      <figure><video src="img/trees.mp4" poster="img/trees_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Runa strikes a dried tree and it breaks into branches and sticks"></video><figcaption>Dried Trees: one strike, and there is firewood.</figcaption></figure>
-    </div>
-    <div class="grid">
-      <div class="card mod"><img class="pix" src="img/icons/tripod.png" alt="" width="64" height="64"><div><h4>Smoking Tripod <span class="ver">1.4</span></h4><p>Build a smoker over any campfire from three sticks and a rope or thread. Smoked meat and fish keep for the road.</p><a href="img/smoke.jpg" data-cap="Smoking Tripod: Meat Smoking at a campfire.">See it in game</a></div></div>
-      <div class="card mod"><img class="pix" src="img/icons/camping.png" alt="" width="64" height="64"><div><h4>Camping <span class="ver">1.4</span></h4><p>Reusable bedrolls, a small one for the bag and a comfortable one for camp. In need, a cloak is enough to sleep outdoors.</p><a href="img/bedroll.jpg" data-cap="Camping: the Small Bedroll recipe.">See it in game</a></div></div>
-      <div class="card mod"><img class="pix" src="img/icons/trees.png" alt="" width="64" height="64"><div><h4>Dried Trees <span class="ver">1.0</span></h4><p>Every kind of dried tree can be broken into sticks.</p></div></div>
-    </div>
+    <article class="feature star flip">
+      <figure><video src="img/tent.mp4" poster="img/tent_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Runa lays out a bedroll beside a fire with a smoking tripod and puts up a tent over it"></video><figcaption>A bedroll by the fire, then a tent over it.</figcaption></figure>
+      <div><h4><img class="mini pix" src="img/icons/camping.png" alt="" width="75" height="80">Camping <span class="ver">1.6</span></h4>
+        <ul>
+          <li>Reusable bedrolls: a small one for the bag, a comfortable one for camp.</li>
+          <li>Put up a one-person tent over either of them.</li>
+          <li>In need, a cloak is enough to sleep outdoors.</li>
+        </ul>
+        <p><a href="img/bedroll.jpg" data-cap="Camping: the Small Bedroll recipe.">See the bedroll recipe</a></p></div>
+    </article>
+    <article class="feature star plain">
+      <figure><video src="img/smoking.mp4" poster="img/smoking_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="A smoking tripod built over a campfire, raw meat hung on it, then the smoked meat, and the same meat burnt after hanging too long"></video><figcaption>Built, hung, smoked, and then forgotten for too long.</figcaption></figure>
+      <div><h4><img class="mini pix" src="img/icons/tripod.png" alt="" width="62" height="80">Smoking Tripod <span class="ver">1.6</span></h4>
+        <ul>
+          <li>Build a smoker over any campfire from three sticks and a rope or thread.</li>
+          <li>Hang meat or fish and walk away: it is ready in about 5 hours.</li>
+          <li>Smoked food keeps for the road, fills a little more and makes you less thirsty.</li>
+          <li>Come back in time. After 7 hours it burns.</li>
+        </ul></div>
+    </article>
+    <article class="feature star plain flip">
+      <figure><video src="img/roast_veg.mp4" poster="img/roast_veg_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Cabbage, leeks, tomatoes, onions and garlic put in the cooking window and roasted together, then the tooltip of the roasted garlic"></video><figcaption>A whole basket goes on the fire at once.</figcaption></figure>
+      <div><h4><img class="mini pix" src="img/icons/vegetables.png" alt="" width="120" height="80">Roasted Vegetables <span class="ver">part of Fishing</span></h4>
+        <ul>
+          <li>Eight vegetables for the fire: cabbage, carrots, beets, leeks, onions, tomatoes, radishes and garlic.</li>
+          <li>More filling than raw, and a little better for the mood.</li>
+          <li>Each one has its own roasted picture and its own story.</li>
+        </ul></div>
+    </article>
+    <article class="feature star plain">
+      <figure><video src="img/roast.mp4" poster="img/roast_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="A cod, a lobster and a shad put on the fire and roasted whole"></video><figcaption>A cod, a lobster and a shad, roasted whole.</figcaption></figure>
+      <div><h4><img class="mini pix" src="img/icons/roast_fish.png" alt="" width="120" height="80">Roasted Fish <span class="ver">part of Fishing</span></h4>
+        <ul>
+          <li>Put the catch on the fire whole, no knife needed.</li>
+          <li>18 roasted fish, each with its own picture.</li>
+          <li>One whole fish feeds you as much as its cooked pieces.</li>
+        </ul></div>
+    </article>
+    <article class="feature star plain flip">
+      <figure><video src="img/trees.mp4" poster="img/trees_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Runa strikes a dried tree and it breaks into branches and sticks"></video><figcaption>One strike, and there is firewood.</figcaption></figure>
+      <div><h4><img class="mini pix" src="img/icons/trees.png" alt="" width="58" height="80">Dried Trees <span class="ver">1.0</span></h4>
+        <ul>
+          <li>Every kind of dried tree can be broken into sticks.</li>
+          <li>Sticks for the campfire, the smoker and the tent are never far away.</li>
+          <li>Stumps and fallen trunks stay as they are.</li>
+        </ul></div>
+    </article>
   </section>
 
   <section class="cat" id="combat">
     <h3 class="cat-name">Combat &amp; Stealth</h3>
     <p class="cat-line">More ways to win a fight, or to never start it.</p>
     <article class="feature star">
+      <figure><video src="img/riding.mp4" poster="img/riding_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Three riders trot over the grass on saddled horses: one with a spear and shield, one with a bow, and Vexlit the xvart"></video><figcaption>Riders as drawn for the game: spear and shield, bow, and Vexlit.</figcaption></figure>
+      <div><h4><img class="mini pix" src="img/icons/riding.png" alt="" width="56" height="80">Riding <span class="ver">1.1</span></h4>
+        <ul>
+          <li>Buy a saddled horse at the Brynn stables and ride out.</li>
+          <li>Cross two tiles per round, and fight from the saddle with your own weapons and skills.</li>
+          <li>The saddlebags hold 20 more slots.</li>
+          <li>She has her own health. She can throw you, and she can die.</li>
+        </ul></div>
+    </article>
+    <article class="feature star flip">
       <figure><video src="img/camo.mp4" poster="img/camo_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Runa turns into a bush, walks up to a herd of bison and attacks"></video><figcaption>Turn into a bush, walk up to the herd, and strike first.</figcaption></figure>
-      <div><h4>Camouflage <span class="ver">1.4</span></h4>
+      <div><h4><img class="mini pix" src="img/icons/camouflage.png" alt="" width="41" height="80">Camouflage <span class="ver">1.4</span></h4>
         <ul>
           <li>A new skill for every character: become a bush, a barrel or an urn, whatever fits the place.</li>
           <li>Walk right past enemies. Each one has to beat your Perception to notice you.</li>
@@ -241,62 +289,58 @@ footer.band{padding-bottom:96px}
         </ul>
         <p><a href="img/camo.jpg" data-cap="Camouflage: the tooltip shows your chance to stay hidden at each distance.">See your chance to stay hidden</a></p></div>
     </article>
-    <article class="feature star flip">
+    <article class="feature star plain">
       <figure><video src="img/shadows.mp4" poster="img/shadows_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Runa, dark and see-through, slips past monsters in a mine and attacks one from behind"></video><figcaption>Slipping past the monsters in a dark mine.</figcaption></figure>
-      <div><h4>Hide in Shadows <span class="ver">part of Camouflage 1.4</span></h4>
+      <div><h4><img class="mini pix" src="img/icons/shadows.png" alt="" width="45" height="80">Hide in Shadows <span class="ver">part of Camouflage 1.4</span></h4>
         <ul>
           <li>A second skill, made for moving through the dark. You turn into a shadow for 30 turns.</li>
           <li>Best at night and in dungeons. Daylight, torches and fires give you away.</li>
           <li>You make half the noise, so you can choose your target.</li>
         </ul></div>
     </article>
-    <article class="feature star">
+    <article class="feature star plain flip">
       <figure><video src="img/spear.mp4" poster="img/spear_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="A spear thrown at a training dummy at the camp"></video><figcaption>A spear thrown at the camp dummy.</figcaption></figure>
-      <div><h4>One-Handed Spears <span class="ver">1.1</span></h4>
+      <div><h4><img class="mini pix" src="img/icons/spears.png" alt="" width="44" height="80">One-Handed Spears <span class="ver">1.3</span></h4>
         <ul>
-          <li>Hold a spear in one hand, beside a shield or a torch.</li>
+          <li>Hold a spear in one hand, beside a shield or a torch. Every spear in the game has its own one-handed picture.</li>
           <li>Throw it: it flies point first and hits hard.</li>
           <li>Pick it up again and keep fighting.</li>
         </ul></div>
     </article>
-    <article class="feature star flip">
+    <article class="feature star plain">
       <figure><video src="img/belt3.mp4" poster="img/belt3_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Flasks, a hatchet and a dagger dragged into the belt slots under the inventory while they appear on the left of the screen, then two daggers thrown at a training dummy"></video><figcaption>What you hang on the belt also shows on the left of the screen, ready to use. Then two dagger throws.</figcaption></figure>
-      <div><h4>Daggers &amp; Potions Belt <span class="ver">2.2</span></h4>
+      <div><h4><img class="mini pix" src="img/icons/belt.png" alt="" width="53" height="80">Daggers &amp; Potions Belt <span class="ver">2.2</span></h4>
         <ul>
           <li>An equipped belt gets its own slots for daggers, small axes, flasks and a lantern.</li>
           <li>They take no room in the bag.</li>
           <li>What you carry on the belt shows on your character.</li>
         </ul></div>
     </article>
-    <article class="feature star">
-      <figure><video src="img/fire_hit.mp4" poster="img/fire_hit_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Jonna casts Fire Barrage and a sparrow goes up in flames"></video><figcaption>Fire Barrage hits a sparrow, and it burns.</figcaption></figure>
-      <div><h4><img class="pix mini" src="img/icons/fire.png" alt="" width="48" height="48">Fire and Oil <span class="ver">1.2</span></h4>
-        <ul>
-          <li>Soak an enemy in oil or strong spirits.</li>
-          <li>The first fire damage sets them ablaze: a spell, a trap, or a hit from a weapon enchanted with fire.</li>
-        </ul></div>
-    </article>
+    <div class="grid">
+      <div class="card mod"><img class="pix" src="img/icons/fire.png" alt="" width="49" height="80"><div><h4>Fire and Flammables <span class="ver">1.2</span></h4><p>Soak an enemy in oil or strong spirits. The first fire damage sets them ablaze: a spell, a trap, or <strong>a hit from a weapon enchanted with fire</strong>.</p></div></div>
+    </div>
   </section>
 
   <section class="cat" id="magic">
     <h3 class="cat-name">Scrolls &amp; Magic</h3>
     <p class="cat-line">Borrowed power for people who never studied it, with the risk that comes along.</p>
     <article class="feature star">
-      <figure><video src="img/spell_scrolls.mp4" poster="img/spell_scrolls_poster.jpg" autoplay muted loop playsinline width="960" height="660" aria-label="Hovering three spell scrolls at the alchemist: Jolt, Flame Wave and Inferno, each with its spell, casts, miscast chance and backfire"></video><figcaption>Jolt, Flame Wave and Inferno at the Brynn alchemist, each showing how likely it is to backfire, and how badly.</figcaption></figure>
-      <div><h4>Spell Scrolls <span class="ver">1.4</span></h4>
+      <figure><video src="img/scroll_lightning.mp4" poster="img/scroll_lightning_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="The inventory is open, a Scroll of Tempest is right clicked and used on a brigand, and lightning strikes two brigands at once"></video><figcaption>Right click the scroll, pick a target, and a Tempest strikes two brigands. That was its last cast: the page is blank.</figcaption></figure>
+      <div><h4><img class="mini pix" src="img/icons/spells.png" alt="" width="38" height="80">Spell Scrolls <span class="ver">1.5</span></h4>
         <ul>
           <li>28 spell scrolls that cast a spell twice without learning it.</li>
+          <li>An empty scroll can be written again by the alchemist or Verren.</li>
           <li>Low Willpower means miscasts and heavy backfire.</li>
           <li>Sold by the Brynn alchemist and by Verren at your caravan.</li>
         </ul>
         <p><a href="img/scrolls.png" data-cap="Spell Scrolls: all 28 scrolls.">See all 28 scrolls</a></p></div>
     </article>
-    <article class="feature star flip">
+    <article class="feature star plain flip">
       <figure><video src="img/enchant_scrolls.mp4" poster="img/enchant_scrolls_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Hovering enchantment scrolls at the alchemist, each tooltip showing its effect"></video><figcaption>Every scroll tells you its effect before you buy it.</figcaption></figure>
-      <div><h4>Enchant Scrolls <span class="ver">1.1</span></h4>
+      <div><h4><img class="mini pix" src="img/icons/enchant.png" alt="" width="47" height="80">Enchant Scrolls <span class="ver">1.2</span></h4>
         <ul>
           <li>Enchantment scrolls show the effect they give before you use them.</li>
-          <li>One in ten carries two effects. Look for the blue name.</li>
+          <li>One in ten carries two effects. Look for the second cord and the blue seal.</li>
           <li>Know if it is for a weapon, or for armour, a shield or jewellery.</li>
         </ul></div>
     </article>
@@ -305,47 +349,63 @@ footer.band{padding-bottom:96px}
   <section class="cat" id="logistics">
     <h3 class="cat-name">Logistics</h3>
     <p class="cat-line">Less time fighting your bags, more time fighting brigands.</p>
-    <article class="feature star flip">
-      <figure><video src="img/potion_box.mp4" poster="img/potion_box_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Bottles moved from the caravan storage into the marked places of a Potion Box"></video><figcaption>Filling a Potion Box from the caravan storage.</figcaption></figure>
-      <div><h4>Potion and Scroll Boxes <span class="ver">1.2</span></h4>
-        <ul>
-          <li>Craft a Potion Box for 10 potions, flasks or herbs, or a Scroll Box for 24 scrolls, at the workbench.</li>
-          <li>Every place is marked, so you see at a glance what is missing.</li>
-        </ul>
-        <a href="img/boxart.png" data-cap="Potion and Scroll Boxes, open and closed."><img src="img/boxart.png" alt="Potion and scroll boxes, open and closed" loading="lazy" width="1600" height="400"></a></div>
-    </article>
     <article class="feature star">
       <figure><video src="img/rolled_hides.mp4" poster="img/rolled_hides_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Right clicking pelts and cloaks in the storage and rolling them up into small bundles"></video><figcaption>Bear and bison pelts, then cloaks, rolled up with a right click.</figcaption></figure>
-      <div><h4>Rolled Hides <span class="ver">1.4</span></h4>
+      <div><h4><img class="mini pix" src="img/icons/hides.png" alt="" width="57" height="80">Rolled Hides <span class="ver">1.4</span></h4>
         <ul>
           <li>Right click a big pelt or a cloak and choose Roll Up.</li>
           <li>A rolled one takes far less space in the bag and the storage.</li>
           <li>Unroll it whenever you need it. Nothing is lost.</li>
         </ul></div>
     </article>
+    <article class="feature star plain flip">
+      <figure><video src="img/potion_box.mp4" poster="img/potion_box_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Bottles moved from the caravan storage into the marked places of a Potion Box"></video><figcaption>Filling a Potion Box from the caravan storage.</figcaption></figure>
+      <div><h4><img class="mini pix" src="img/icons/boxes.png" alt="" width="51" height="80">Potion and Scroll Boxes <span class="ver">1.2</span></h4>
+        <ul>
+          <li>Craft a Potion Box for 10 potions, flasks or herbs, or a Scroll Box for 24 scrolls, at the workbench.</li>
+          <li>Every place is marked, so you see at a glance what is missing.</li>
+        </ul>
+        <a href="img/boxart.png" data-cap="Potion and Scroll Boxes, open and closed."><img src="img/boxart.png" alt="Potion and scroll boxes, open and closed" loading="lazy" width="1600" height="400"></a></div>
+    </article>
+    <article class="feature star plain">
+      <figure><video src="img/reorder.mp4" poster="img/reorder_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Four messy storage tabs. One click on the reorder button, and every item flies to its own tab: Sell, Supplies, Gear or Treasures"></video><figcaption>One click for all four tabs. Drawn with the game's own item pictures.</figcaption></figure>
+      <div><h4><img class="mini pix" src="img/icons/reorder.png" alt="" width="72" height="80">Reorder by Type <span class="ver">1.4</span></h4>
+        <ul>
+          <li>The caravan's reorder button sorts every tab by type: Sell, Supplies, Gear and Treasures.</li>
+          <li>Food that spoils soonest goes to the front.</li>
+<li>Labelled boxes and bags fill up, and what lies in the wrong one moves to the right one.</li>
+          <li>Right click an item to mark it for sale, and it goes to Sell.</li>
+        </ul></div>
+    </article>
+    <article class="feature star plain flip">
+      <figure><video src="img/rotate.mp4" poster="img/rotate_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="A spear too tall for the bag is turned on its side with the Q key and fits in the last row, then a rolled hide does the same"></video><figcaption>Too tall for the bag? Q. Drawn with the game's own item pictures.</figcaption></figure>
+      <div><h4><img class="mini pix" src="img/icons/rotate.png" alt="" width="62" height="80">Rotate Items <span class="ver">1.2</span></h4>
+        <ul>
+          <li>Press Q while dragging to turn an item on its side.</li>
+          <li>Long weapons and rolled hides fit in the gaps you have left.</li>
+        </ul></div>
+    </article>
     <div class="grid">
-      <div class="card mod"><img class="pix" src="img/icons/bags.png" alt="" width="64" height="64"><div><h4>Money Bag Labels <span class="ver">1.6</span></h4><p>Label money bags and caskets. A labelled bag collects only its own kind of valuables, by itself.</p><a href="img/bags.jpg" data-cap="Money Bag Labels: labelled bags in the caravan storage.">See it in game</a></div></div>
-      <div class="card mod"><img class="pix" src="img/icons/reorder.png" alt="" width="64" height="64"><div><h4>Reorder by Type <span class="ver">1.3</span></h4><p>The caravan's reorder button sorts every tab by type: Sell, Supplies, Gear and Treasures.</p></div></div>
-      <div class="card mod"><img class="pix" src="img/icons/usebags.png" alt="" width="64" height="64"><div><h4>Use From Bags <span class="ver">1.1</span></h4><p>Use and throw items straight from an open backpack.</p></div></div>
-      <div class="card mod"><img class="pix" src="img/icons/rotate.png" alt="" width="64" height="64"><div><h4>Rotate Items <span class="ver">1.2</span></h4><p>Press Q while dragging to turn an item on its side.</p></div></div>
+      <div class="card mod"><img class="pix" src="img/icons/bags.png" alt="" width="66" height="80"><div><h4>Money Bag Labels <span class="ver">1.7</span></h4><p>Label money bags and caskets. A labelled bag collects only its own kind of valuables, by itself.</p><a href="img/bags.jpg" data-cap="Money Bag Labels: labelled bags in the caravan storage.">See it in game</a></div></div>
+      <div class="card mod"><img class="pix" src="img/icons/usebags.png" alt="" width="67" height="80"><div><h4>Use From Bags <span class="ver">1.1</span></h4><p>Use and throw items straight from an open backpack.</p></div></div>
     </div>
   </section>
 
   <section class="cat" id="loot">
     <h3 class="cat-name">Loot &amp; Repair</h3>
     <p class="cat-line">Loot worth carrying home, and tools worth keeping.</p>
-    <article class="feature">
-      <figure><a href="img/trader.png"><img src="img/trader.png" alt="Trading window of Skinflint Homs, a fence in Brynn, with 6202 crowns and his goods" loading="lazy" width="950" height="870"></a><figcaption>Skinflint Homs, a fence in Brynn, with 6202 crowns ready to buy your loot.</figcaption></figure>
-      <div><h4>Fair Prices <span class="ver">1.1</span></h4>
+    <article class="feature star">
+      <figure><video src="img/repair.mp4" poster="img/repair_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="A repair kit is applied to a claw trap, whose durability goes from 2 of 3 to 3 of 3, then to a crowbar, from 71 to 75 of 75"></video><figcaption>One repair kit: a claw trap back to 3/3, then a crowbar back to 75/75.</figcaption></figure>
+      <div><h4><img class="mini pix" src="img/icons/repair.png" alt="" width="50" height="80">Tool Repair <span class="ver">1.0</span></h4>
         <ul>
-          <li>Traders pay more for pelts and magic items.</li>
-          <li>They carry more gold as your reputation in their town grows.</li>
+          <li>Repair kits also fix crowbars, nets and traps.</li>
+          <li>Right click the kit, pick Apply, then click the worn tool.</li>
+          <li>Your favorite crowbar no longer ends up in the trash.</li>
         </ul></div>
-    </article>
-    <div class="grid">
-      <div class="card mod"><img class="pix" src="img/icons/dismantle.png" alt="" width="64" height="64"><div><h4>Dismantle More <span class="ver">1.1</span></h4><p>With the skill, dismantle weapons, shields, rings, amulets and nets too.</p></div></div>
-      <div class="card mod"><img class="pix" src="img/icons/loot.png" alt="" width="64" height="64"><div><h4>Loot Condition <span class="ver">1.0</span></h4><p>A quick surprise kill keeps the enemy's gear intact. A long fight wears it out.</p></div></div>
-      <div class="card mod"><img class="pix" src="img/icons/repair.png" alt="" width="64" height="64"><div><h4>Tool Repair <span class="ver">1.0</span></h4><p>Repair kits fix crowbars, nets and bear traps.</p></div></div>
+    </article>    <div class="grid">
+      <div class="card mod"><img class="pix" src="img/icons/dismantle.png" alt="" width="62" height="80"><div><h4>Dismantle More <span class="ver">1.1</span></h4><p>With the skill, dismantle weapons, shields, rings, amulets and nets too.</p></div></div>
+      <div class="card mod"><img class="pix" src="img/icons/loot.png" alt="" width="46" height="80"><div><h4>Loot Condition <span class="ver">1.0</span></h4><p>A quick surprise kill keeps the enemy's gear intact. A long fight wears it out.</p></div></div>
+      <div class="card mod"><img class="pix" src="img/icons/prices.png" alt="" width="69" height="80"><div><h4>Fair Prices <span class="ver">1.1</span></h4><p>Traders pay more for pelts and magic items, and carry more gold as your reputation in their town grows.</p></div></div>
     </div>
   </section>
 
@@ -354,41 +414,61 @@ footer.band{padding-bottom:96px}
     <p class="cat-line">Reasons to stay a while and talk to people.</p>
     <article class="feature star flip">
       <figure><video src="img/fair.mp4" poster="img/fair_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Three visitors wait at the striped fair stall in the camp, then goods are laid out in the Fair Stall window"></video><figcaption>Visitors at your stall, and goods laid out for them.</figcaption></figure>
-      <div><h4>Caravan Fair <span class="ver">1.3</span></h4>
+      <div><h4><img class="mini pix" src="img/icons/fair.png" alt="" width="39" height="80">Caravan Fair <span class="ver">1.4</span></h4>
         <ul>
           <li>Unlock it with the caravan's Trade Preferences upgrade, then lay out what you want to sell.</li>
-          <li>While you are away, visitors walk the camp and buy now and then. The crowns go to your purse.</li>
+          <li>Visitors buy over the hours and days and pay 20% more than a vendor. Cheap goods go first, and every item shows its chance to sell.</li>
+          <li>The crowns wait in the stall until you collect them.</li>
           <li>New visitors every day. Rain keeps most of them away, and a storm keeps all of them away.</li>
         </ul></div>
     </article>
     <article class="feature star">
-      <figure><video src="img/venemist.mp4" poster="img/venemist_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Venemist's stock with the Draught of Forgetting, then the potion is drunk and the ability points are spent again on other skills"></video><figcaption>His Draught of Forgetting: drink it, get your ability points back, and learn something else.</figcaption></figure>
-      <div><h4><img class="pix mini" src="img/icons/venemist.png" alt="" width="48" height="48">Venemist the Occultist <span class="ver">1.2</span></h4>
+      <figure><video src="img/dogs.mp4" poster="img/dogs_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Ten pixel art dogs wagging their tails: eight breeds and two corgis, some with a small pack or a water keg"></video><figcaption>The new dogs as drawn for the game, some with a pack or a water keg.</figcaption></figure>
+      <div><h4>Dog Companion <span class="ver">1.0</span></h4>
         <ul>
-          <li>Once his story is done, he stays at the Brynn docks tavern and trades.</li>
+          <li>Pet a dog five times and you can tame it. It follows you, bites what you fight, sits, sleeps and comes to your whistle.</li>
+          <li>It grows with your level and has its own health bar. It can die, so look after it.</li>
+          <li>Give it a pack with six slots or a small water keg.</li>
+          <li>Eight new breeds roam the towns, each dog with its own name. Two corgis, Rayssa and Holly, live at the Drunken Woodsman.</li>
+        </ul></div>
+    </article>
+    <article class="feature star plain flip">
+      <figure><video src="img/venemist3.mp4" poster="img/venemist3_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Venemist's stock with the Draught of Forgetting, then the potion is drunk and all ability points are back"></video><figcaption>His Draught of Forgetting: drink it, and every ability point comes back.</figcaption></figure>
+      <div><h4><img class="mini pix" src="img/icons/venemist.png" alt="" width="37" height="80">Skill Reset <span class="ver">1.2</span></h4>
+        <ul>
+          <li>Once his story is done, Venemist the occultist stays at the Brynn docks tavern and trades.</li>
           <li>Now and then he has a Draught of Forgetting, which resets your skills.</li>
         </ul></div>
     </article>
     <div class="grid">
-      <div class="card mod"><img class="pix" src="img/icons/esc.png" alt="" width="64" height="64"><div><h4>Esc Goodbye <span class="ver">1.0</span></h4><p>ESC ends a conversation, but only when the last answer is a goodbye.</p></div></div>
+      <div class="card mod"><img class="pix" src="img/icons/elves.png" alt="" width="24" height="80"><div><h4>The House of the Azure Thread <span class="ver">1.1</span></h4><p>Share tea and a hookah with the elves of Brynn and earn their trust: elven goods, better prices, and Ink and Lies, a night quest about who prints the lies against them.</p></div></div>
+      <div class="card mod"><img class="pix" src="img/icons/pets.png" alt="" width="46" height="80"><div><h4>Pet Animals <span class="ver">1.1</span></h4><p>Right click a friendly animal beside you and pet it: dogs, the cat, horses and the rest of the farmyard.</p></div></div>
     </div>
   </section>
 
   <section class="cat" id="ui">
     <h3 class="cat-name">UI &amp; Stats</h3>
     <p class="cat-line">Know your numbers before they kill you.</p>
-    <article class="feature">
+    <article class="feature star plain">
       <figure><video src="img/stats_zoom.mp4" poster="img/stats_zoom_poster.jpg" autoplay muted loop playsinline width="960" height="660" aria-label="Zoom on the block, dodge, crit, sanity and morale bars, then on the Dodge Chance tooltip"></video><figcaption>Block, dodge, crit, sanity and morale at a glance. Then hover a stat to see where every point comes from.</figcaption></figure>
-      <div><h4>Combat Stats <span class="ver">1.7</span></h4>
+      <div><h4><img class="mini pix" src="img/icons/stats.png" alt="" width="69" height="80">Combat Stats <span class="ver">1.7</span></h4>
         <ul>
           <li>A second skill bar, and block, dodge, crit and survival bars right above your health and energy.</li>
           <li>Casters get a backfire bar with their miscast chance.</li>
           <li>Every stat explained in plain words.</li>
         </ul></div>
     </article>
+    <article class="feature star plain flip">
+      <figure><video src="img/esc.mp4" poster="img/esc_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="A conversation closed with the Esc key, which picks the farewell line"></video><figcaption>One press of Esc and the conversation ends politely.</figcaption></figure>
+      <div><h4><img class="mini pix" src="img/icons/esc.png" alt="" width="54" height="80">Esc Goodbye <span class="ver">1.1</span></h4>
+        <ul>
+          <li>Esc picks the farewell, wherever it is in the list.</li>
+          <li>It never picks a quest answer for you.</li>
+        </ul></div>
+    </article>
     <div class="grid">
-      <div class="card mod"><img class="pix" src="img/icons/skin.png" alt="" width="64" height="64"><div><h4>Right Click to Skin <span class="ver">1.0</span></h4><p>Right click a dead animal beside you and skin it, with the Butchering skill.</p></div></div>
-      <div class="card mod"><img class="pix" src="img/icons/worn.png" alt="" width="64" height="64"><div><h4>Worn Item Names <span class="ver">1.1</span></h4><p>Common items on the ground below half durability show their name in grey. Magic items keep their color.</p></div></div>
+      <div class="card mod"><img class="pix" src="img/icons/skin.png" alt="" width="61" height="80"><div><h4>Right Click to Skin <span class="ver">1.0</span></h4><p>Right click a dead animal beside you and skin it, with the Butchering skill.</p></div></div>
+      <div class="card mod"><img class="pix" src="img/icons/worn.png" alt="" width="52" height="80"><div><h4>Worn Item Names <span class="ver">1.1</span></h4><p>Common items on the ground below half durability show their name in grey. Magic items keep their color.</p></div></div>
     </div>
   </section>
 </div></section>
@@ -398,7 +478,7 @@ footer.band{padding-bottom:96px}
   <p>Separate mods, with their own story, voice and altar at the caravan.</p>
   <div class="chars">
     <div class="char">
-      <a href="img/vexlit_select.jpg" data-cap="Vexlit in the Select Character window."><img src="img/vexlit_select.jpg" alt="Vexlit in the Select Character window, with his stats, trait, affinities and story" loading="lazy" width="1508" height="1050"></a>
+      <a href="img/vexlit_select.jpg" data-cap="Vexlit in the Select Character window."><img src="img/vexlit_select.jpg" alt="Vexlit in the Select Character window, with his stats, trait, affinities and story" width="1508" height="1050"></a>
       <h3>Vexlit, the last <span class="x">x</span>vart</h3>
       <p><b>He survived the day the adventurers of Baldur's Gate wiped out his village.</b></p>
       <p>Vexlit grew up in the Hollow, a village of mud huts and stolen cows in the hills south of Baldur's Gate, where his uncle Nexlit was chief. One morning six adventurers walked in. Nobody had sent them. The xvarts ran at them with rusty swords, and the six cut them down, searched the huts, and left with eleven coins and a candle.</p>
@@ -409,11 +489,11 @@ footer.band{padding-bottom:96px}
         <li>Raxivort's Favour grows the longer he stays out of towns and the more humans fall.</li>
         <li>A quest for Raxivort's flag, hidden in a cave marked on your map, and an altar for the camp.</li>
       </ul>
-      <figure><video src="img/vexlit_fight.mp4" poster="img/vexlit_fight_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Vexlit fights three brigands on a forest road at night with a spear and a shield"></video><figcaption>Vexlit meets three brigands on the road at night.</figcaption></figure>
+      <figure><video src="img/xvart_quest.mp4" poster="img/xvart_quest_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="The Flag of Raxivort quest: a cave marked on the map, the flag in a chest, and the banner raised over the xvart caravan"></video><figcaption>The Flag of Raxivort: marked on the map, found in a cave, raised over the camp.</figcaption></figure>
       <p><a href="img/favour.jpg" data-cap="Raxivort's Favour, at the caravan at night.">See Raxivort's Favour in game</a></p>
     </div>
     <div class="char">
-      <a href="img/runa_select.jpg" data-cap="Runa in the Select Character window."><img src="img/runa_select.jpg" alt="Runa in the Select Character window, with her stats, trait, affinities and story" loading="lazy" width="1508" height="1050"></a>
+      <a href="img/runa_select.jpg" data-cap="Runa in the Select Character window."><img src="img/runa_select.jpg" alt="Runa in the Select Character window, with her stats, trait, affinities and story" width="1508" height="1050"></a>
       <h3>Runa, the poacher</h3>
       <p><b>Hunted for deaths she did not cause.</b></p>
       <p>Runa grew up hungry in the forests of Skadia, where every deer belonged to a lord. So she learned to take what she needed: walk without a sound, set a snare in the dark, finish the work with a knife.</p>
@@ -423,13 +503,14 @@ footer.band{padding-bottom:96px}
         <li>Fights with a dagger in each hand, knows her way around a spear, and grows stronger with every troll, gulon and moose she brings down.</li>
         <li>She keeps the old faith of the north. Buy a carved idol from the Skadian trader in Brynn and raise it at the camp for the Skald's Song.</li>
       </ul>
+      <figure><video src="img/runa_hunt.mp4" poster="img/runa_hunt_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Runa hides as a bush, shoots a saiga with a sling, then ambushes a herd of bison"></video><figcaption>Hidden as a bush: a sling for the saiga, then a surprise for the bison.</figcaption></figure>
     </div>
   </div>
 </div></section>
 
 <section class="band" id="install"><div class="wrap">
   <h2>Install in a few minutes</h2>
-  <p><a class="btn" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.15.zip" data-get>Download Stoneshard Overhaul 1.15</a></p>
+  <p><a class="btn" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.17.zip" data-get>Download Stoneshard Overhaul 1.17</a></p>
   <p class="note">Test version, zip, 5 MB. Inside: the Overhaul, Runa, Vexlit and a short install guide.</p>
   <ol class="steps">
     <li>Back up your saves first: this is a test version. Press Windows + R, paste <b>%LOCALAPPDATA%\StoneShard</b>, and copy the <b>characters_v1</b> folder somewhere safe.</li>
@@ -449,7 +530,7 @@ Steps, in order. Tell me what you are about to do and wait for my OK before each
 2. Back up my saves first: copy %LOCALAPPDATA%\StoneShard to a dated folder. Never delete or edit any save.
 3. Check for ModShardLauncher. If it is missing, tell me to download version 0.13.2.0 from https://github.com/ModShardTeam/ModShardLauncher/releases/download/v0.13.2.0/msl.zip; do not download anything without my OK. It needs the .NET Desktop Runtime 6.0.
 4. In the game folder, rename data.win to vanilla.win. If vanilla.win already exists, stop and ask me: never overwrite it.
-5. Ask me for the pack I downloaded from the website (Stoneshard-Overhaul-1.15.zip) and unzip it. Put StoneshardOverhaul.sml (and the character mods I choose: A08 is Runa, A17 is Vexlit) in the launcher's Mods folder.
+5. Ask me for the pack I downloaded from the website (Stoneshard-Overhaul-1.17.zip) and unzip it. Put StoneshardOverhaul.sml (and the character mods I choose: A08 is Runa, A17 is Vexlit) in the launcher's Mods folder.
 6. Tell me to open ModShardLauncher.exe, click the anvil, then the folder button, pick vanilla.win, tick the mods, click Save and save as modded.win in the game folder. I click the buttons myself.
 7. When I start the game, it asks which .win file to use: I pick modded.win.
 Rules: the game must be closed while you work. Never share or upload any .win file: they are the game's own files. Use either the Overhaul or the separate mods, never both. After a game update, Steam brings back a new data.win: rename it to vanilla.win again and patch again. Official guide: https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html</pre>
@@ -460,9 +541,9 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
 <section class="band" id="roadmap"><div class="wrap">
   <h2>What comes next</h2>
   <div class="road">
-    <div><b>Soon</b><span>Petting animals: dogs, cats, horses and the rest of the farmyard. Built, and being tested.</span></div>
+    <div><b>Soon</b><span>Charging from the saddle, with the risk of a fall, and a cart for the heavy loot.</span></div>
     <div><b>Planned</b><span>A character builder, so you can make your own mercenary from the game's portraits and bodies.</span></div>
-    <div><b>Ideas</b><span>Horses that carry your loot, tents, playable instruments, and wood you can chop into planks.</span></div>
+    <div><b>Ideas</b><span>Playable instruments, and wood you can chop into planks.</span></div>
     <div><b>Always</b><span>Keeping every mod working with each official update, including the coming Ancient Echoes changes to enchanting.</span></div>
   </div>
 </div></section>
@@ -479,8 +560,6 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
         <option value="">No vote, just an idea</option>
         <option value="character_builder">Character builder</option>
         <option value="horses">Horses that carry your loot</option>
-        <option value="tents">Tents and camping gear</option>
-        <option value="petting">Petting animals</option>
         <option value="instruments">Playable instruments</option>
         <option value="woodcutting">Chopping wood into planks</option>
         <option value="other">Something else</option>
@@ -502,7 +581,7 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
       <textarea id="bugSteps" name="bugSteps" rows="3" maxlength="4000"></textarea>
       <div class="two">
         <div><label for="bugGame">Game version</label><input id="bugGame" name="bugGame" maxlength="40" placeholder="0.9.4.25-vm"></div>
-        <div><label for="bugPack">Pack version</label><input id="bugPack" name="bugPack" maxlength="40" placeholder="1.15"></div>
+        <div><label for="bugPack">Pack version</label><input id="bugPack" name="bugPack" maxlength="40" placeholder="1.17"></div>
       </div>
       <label for="bugShot">Screenshot (optional, up to 5 MB)</label>
       <input id="bugShot" name="bugShot" type="file" accept="image/png,image/jpeg,image/webp,image/gif">
@@ -518,7 +597,7 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
     <h2>Keep the campfire burning</h2>
     <p>Every mod here is free, and it will stay free. If the pack gave you a better run, a donation buys the time to build the next ones: the character builder, horses, and keeping everything working as Stoneshard grows.</p>
     <p>If you can't donate, a comment, a bug report or a screenshot of your run helps just as much.</p>
-    <p><a class="btn" href="https://buymeacoffee.com/xvart" target="_blank" rel="noopener">Donate</a> <a class="btn ghost" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.15.zip" data-get>Download the pack</a></p>
+    <p><a class="btn" href="https://buymeacoffee.com/xvart" target="_blank" rel="noopener">Donate</a> <a class="btn ghost" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.17.zip" data-get>Download the pack</a></p>
     <p class="note">Donations go through Buy Me a Coffee.</p>
   </div>
   <div class="tiers">
@@ -634,7 +713,7 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
   });
 }
 </script>
-<div class="float"><a class="beer get" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.15.zip" data-get aria-label="Download Stoneshard Overhaul 1.15"><svg viewBox="0 0 14 14" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true" fill="#fff"><path d="M5 1h4v5h3v1h-1v1h-1v1h-1v1H8v1H6v-1H5V9H4V8H3V7H2V6h3zM1 11h2v1h8v-1h2v3H1z"/></svg>Download</a><a class="beer" href="https://buymeacoffee.com/xvart" target="_blank" rel="noopener"><svg viewBox="0 0 14 14" width="28" height="28" shape-rendering="crispEdges" aria-hidden="true"><rect x="3" y="0" width="5" height="1" fill="#2a1606"/><rect x="2" y="1" width="1" height="1" fill="#2a1606"/><rect x="3" y="1" width="5" height="1" fill="#fffaf0"/><rect x="8" y="1" width="2" height="1" fill="#2a1606"/><rect x="1" y="2" width="1" height="1" fill="#2a1606"/><rect x="2" y="2" width="8" height="1" fill="#fffaf0"/><rect x="10" y="2" width="1" height="1" fill="#2a1606"/><rect x="1" y="3" width="1" height="1" fill="#2a1606"/><rect x="2" y="3" width="1" height="1" fill="#fffaf0"/><rect x="3" y="3" width="1" height="1" fill="#e6d3ae"/><rect x="4" y="3" width="3" height="1" fill="#fffaf0"/><rect x="7" y="3" width="1" height="1" fill="#e6d3ae"/><rect x="8" y="3" width="2" height="1" fill="#fffaf0"/><rect x="10" y="3" width="1" height="1" fill="#2a1606"/><rect x="1" y="4" width="1" height="1" fill="#2a1606"/><rect x="2" y="4" width="2" height="1" fill="#fffaf0"/><rect x="4" y="4" width="1" height="1" fill="#d9780f"/><rect x="5" y="4" width="2" height="1" fill="#fffaf0"/><rect x="7" y="4" width="1" height="1" fill="#d9780f"/><rect x="8" y="4" width="2" height="1" fill="#fffaf0"/><rect x="10" y="4" width="3" height="1" fill="#2a1606"/><rect x="1" y="5" width="1" height="1" fill="#2a1606"/><rect x="2" y="5" width="1" height="1" fill="#d9780f"/><rect x="3" y="5" width="1" height="1" fill="#ffb84d"/><rect x="4" y="5" width="2" height="1" fill="#d9780f"/><rect x="6" y="5" width="1" height="1" fill="#fffaf0"/><rect x="7" y="5" width="2" height="1" fill="#d9780f"/><rect x="9" y="5" width="1" height="1" fill="#a9540a"/><rect x="10" y="5" width="1" height="1" fill="#2a1606"/><rect x="11" y="5" width="2" height="1" fill="#fffaf0"/><rect x="13" y="5" width="1" height="1" fill="#2a1606"/><rect x="1" y="6" width="1" height="1" fill="#2a1606"/><rect x="2" y="6" width="1" height="1" fill="#d9780f"/><rect x="3" y="6" width="1" height="1" fill="#ffb84d"/><rect x="4" y="6" width="5" height="1" fill="#d9780f"/><rect x="9" y="6" width="1" height="1" fill="#a9540a"/><rect x="10" y="6" width="2" height="1" fill="#2a1606"/><rect x="12" y="6" width="1" height="1" fill="#fffaf0"/><rect x="13" y="6" width="1" height="1" fill="#2a1606"/><rect x="1" y="7" width="1" height="1" fill="#2a1606"/><rect x="2" y="7" width="1" height="1" fill="#d9780f"/><rect x="3" y="7" width="1" height="1" fill="#ffb84d"/><rect x="4" y="7" width="5" height="1" fill="#d9780f"/><rect x="9" y="7" width="1" height="1" fill="#a9540a"/><rect x="10" y="7" width="2" height="1" fill="#2a1606"/><rect x="12" y="7" width="1" height="1" fill="#fffaf0"/><rect x="13" y="7" width="1" height="1" fill="#2a1606"/><rect x="1" y="8" width="1" height="1" fill="#2a1606"/><rect x="2" y="8" width="1" height="1" fill="#d9780f"/><rect x="3" y="8" width="1" height="1" fill="#ffb84d"/><rect x="4" y="8" width="5" height="1" fill="#d9780f"/><rect x="9" y="8" width="1" height="1" fill="#a9540a"/><rect x="10" y="8" width="2" height="1" fill="#2a1606"/><rect x="12" y="8" width="1" height="1" fill="#fffaf0"/><rect x="13" y="8" width="1" height="1" fill="#2a1606"/><rect x="1" y="9" width="1" height="1" fill="#2a1606"/><rect x="2" y="9" width="1" height="1" fill="#d9780f"/><rect x="3" y="9" width="1" height="1" fill="#ffb84d"/><rect x="4" y="9" width="5" height="1" fill="#d9780f"/><rect x="9" y="9" width="1" height="1" fill="#a9540a"/><rect x="10" y="9" width="2" height="1" fill="#2a1606"/><rect x="12" y="9" width="1" height="1" fill="#fffaf0"/><rect x="13" y="9" width="1" height="1" fill="#2a1606"/><rect x="1" y="10" width="1" height="1" fill="#2a1606"/><rect x="2" y="10" width="1" height="1" fill="#d9780f"/><rect x="3" y="10" width="1" height="1" fill="#ffb84d"/><rect x="4" y="10" width="5" height="1" fill="#d9780f"/><rect x="9" y="10" width="1" height="1" fill="#a9540a"/><rect x="10" y="10" width="1" height="1" fill="#2a1606"/><rect x="11" y="10" width="2" height="1" fill="#fffaf0"/><rect x="13" y="10" width="1" height="1" fill="#2a1606"/><rect x="1" y="11" width="1" height="1" fill="#2a1606"/><rect x="2" y="11" width="1" height="1" fill="#d9780f"/><rect x="3" y="11" width="1" height="1" fill="#ffb84d"/><rect x="4" y="11" width="5" height="1" fill="#d9780f"/><rect x="9" y="11" width="1" height="1" fill="#a9540a"/><rect x="10" y="11" width="3" height="1" fill="#2a1606"/><rect x="1" y="12" width="1" height="1" fill="#2a1606"/><rect x="2" y="12" width="8" height="1" fill="#a9540a"/><rect x="10" y="12" width="1" height="1" fill="#2a1606"/><rect x="2" y="13" width="8" height="1" fill="#2a1606"/></svg>Buy me a beer</a></div>
+<div class="float"><a class="beer get" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.17.zip" data-get aria-label="Download Stoneshard Overhaul 1.17"><svg viewBox="0 0 14 14" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true" fill="#fff"><path d="M5 1h4v5h3v1h-1v1h-1v1h-1v1H8v1H6v-1H5V9H4V8H3V7H2V6h3zM1 11h2v1h8v-1h2v3H1z"/></svg>Download</a><a class="beer" href="https://buymeacoffee.com/xvart" target="_blank" rel="noopener"><svg viewBox="0 0 14 14" width="28" height="28" shape-rendering="crispEdges" aria-hidden="true"><rect x="3" y="0" width="5" height="1" fill="#2a1606"/><rect x="2" y="1" width="1" height="1" fill="#2a1606"/><rect x="3" y="1" width="5" height="1" fill="#fffaf0"/><rect x="8" y="1" width="2" height="1" fill="#2a1606"/><rect x="1" y="2" width="1" height="1" fill="#2a1606"/><rect x="2" y="2" width="8" height="1" fill="#fffaf0"/><rect x="10" y="2" width="1" height="1" fill="#2a1606"/><rect x="1" y="3" width="1" height="1" fill="#2a1606"/><rect x="2" y="3" width="1" height="1" fill="#fffaf0"/><rect x="3" y="3" width="1" height="1" fill="#e6d3ae"/><rect x="4" y="3" width="3" height="1" fill="#fffaf0"/><rect x="7" y="3" width="1" height="1" fill="#e6d3ae"/><rect x="8" y="3" width="2" height="1" fill="#fffaf0"/><rect x="10" y="3" width="1" height="1" fill="#2a1606"/><rect x="1" y="4" width="1" height="1" fill="#2a1606"/><rect x="2" y="4" width="2" height="1" fill="#fffaf0"/><rect x="4" y="4" width="1" height="1" fill="#d9780f"/><rect x="5" y="4" width="2" height="1" fill="#fffaf0"/><rect x="7" y="4" width="1" height="1" fill="#d9780f"/><rect x="8" y="4" width="2" height="1" fill="#fffaf0"/><rect x="10" y="4" width="3" height="1" fill="#2a1606"/><rect x="1" y="5" width="1" height="1" fill="#2a1606"/><rect x="2" y="5" width="1" height="1" fill="#d9780f"/><rect x="3" y="5" width="1" height="1" fill="#ffb84d"/><rect x="4" y="5" width="2" height="1" fill="#d9780f"/><rect x="6" y="5" width="1" height="1" fill="#fffaf0"/><rect x="7" y="5" width="2" height="1" fill="#d9780f"/><rect x="9" y="5" width="1" height="1" fill="#a9540a"/><rect x="10" y="5" width="1" height="1" fill="#2a1606"/><rect x="11" y="5" width="2" height="1" fill="#fffaf0"/><rect x="13" y="5" width="1" height="1" fill="#2a1606"/><rect x="1" y="6" width="1" height="1" fill="#2a1606"/><rect x="2" y="6" width="1" height="1" fill="#d9780f"/><rect x="3" y="6" width="1" height="1" fill="#ffb84d"/><rect x="4" y="6" width="5" height="1" fill="#d9780f"/><rect x="9" y="6" width="1" height="1" fill="#a9540a"/><rect x="10" y="6" width="2" height="1" fill="#2a1606"/><rect x="12" y="6" width="1" height="1" fill="#fffaf0"/><rect x="13" y="6" width="1" height="1" fill="#2a1606"/><rect x="1" y="7" width="1" height="1" fill="#2a1606"/><rect x="2" y="7" width="1" height="1" fill="#d9780f"/><rect x="3" y="7" width="1" height="1" fill="#ffb84d"/><rect x="4" y="7" width="5" height="1" fill="#d9780f"/><rect x="9" y="7" width="1" height="1" fill="#a9540a"/><rect x="10" y="7" width="2" height="1" fill="#2a1606"/><rect x="12" y="7" width="1" height="1" fill="#fffaf0"/><rect x="13" y="7" width="1" height="1" fill="#2a1606"/><rect x="1" y="8" width="1" height="1" fill="#2a1606"/><rect x="2" y="8" width="1" height="1" fill="#d9780f"/><rect x="3" y="8" width="1" height="1" fill="#ffb84d"/><rect x="4" y="8" width="5" height="1" fill="#d9780f"/><rect x="9" y="8" width="1" height="1" fill="#a9540a"/><rect x="10" y="8" width="2" height="1" fill="#2a1606"/><rect x="12" y="8" width="1" height="1" fill="#fffaf0"/><rect x="13" y="8" width="1" height="1" fill="#2a1606"/><rect x="1" y="9" width="1" height="1" fill="#2a1606"/><rect x="2" y="9" width="1" height="1" fill="#d9780f"/><rect x="3" y="9" width="1" height="1" fill="#ffb84d"/><rect x="4" y="9" width="5" height="1" fill="#d9780f"/><rect x="9" y="9" width="1" height="1" fill="#a9540a"/><rect x="10" y="9" width="2" height="1" fill="#2a1606"/><rect x="12" y="9" width="1" height="1" fill="#fffaf0"/><rect x="13" y="9" width="1" height="1" fill="#2a1606"/><rect x="1" y="10" width="1" height="1" fill="#2a1606"/><rect x="2" y="10" width="1" height="1" fill="#d9780f"/><rect x="3" y="10" width="1" height="1" fill="#ffb84d"/><rect x="4" y="10" width="5" height="1" fill="#d9780f"/><rect x="9" y="10" width="1" height="1" fill="#a9540a"/><rect x="10" y="10" width="1" height="1" fill="#2a1606"/><rect x="11" y="10" width="2" height="1" fill="#fffaf0"/><rect x="13" y="10" width="1" height="1" fill="#2a1606"/><rect x="1" y="11" width="1" height="1" fill="#2a1606"/><rect x="2" y="11" width="1" height="1" fill="#d9780f"/><rect x="3" y="11" width="1" height="1" fill="#ffb84d"/><rect x="4" y="11" width="5" height="1" fill="#d9780f"/><rect x="9" y="11" width="1" height="1" fill="#a9540a"/><rect x="10" y="11" width="3" height="1" fill="#2a1606"/><rect x="1" y="12" width="1" height="1" fill="#2a1606"/><rect x="2" y="12" width="8" height="1" fill="#a9540a"/><rect x="10" y="12" width="1" height="1" fill="#2a1606"/><rect x="2" y="13" width="8" height="1" fill="#2a1606"/></svg>Buy me a beer</a></div>
 <script>document.querySelectorAll('[data-get]').forEach(a=>a.addEventListener('click',()=>setTimeout(()=>document.getElementById('install').scrollIntoView(),600)));</script>
 <script>
 /* Anonymous counts: visits, downloads, scroll depth, time and pointer heat per section. No cookies, no names, no addresses.
