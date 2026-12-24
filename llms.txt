@@ -1,0 +1,42 @@
+# Stoneshard Overhaul
+
+> A free, unofficial fan-made mod pack for the PC game Stoneshard, by Xvart. One mod with 33 gameplay modules, plus four optional playable characters. Current version: 1.18, a test version.
+
+- It needs your own copy of Stoneshard on Steam, on the "modbranch" beta (0.9.4.25-vm), and ModShardLauncher 0.13.2.0.
+- It is free. Donations are optional.
+- Recommended without other mods: they can change the same parts of the game.
+- Back up your saves first, and start a new character.
+- Stoneshard belongs to Ink Stains Games. This project is not affiliated with them.
+- Code and texts were written with Claude, new pixel art was made with PixelLab, and the voices with ElevenLabs. Design and testing by Xvart.
+
+## Pages
+
+- [Stoneshard Overhaul](https://xvarts.github.io/Stoneshard-Overhaul-website/): every module with pictures and videos, the characters, the install steps and the download
+- [How to install Stoneshard mods](https://xvarts.github.io/Stoneshard-Overhaul-website/install-stoneshard-mods/): modbranch, ModShardLauncher and fixes for common problems, useful for any Stoneshard mod
+- [Download the latest version](https://xvarts.github.io/Stoneshard-Overhaul-website/download/Stoneshard-Overhaul-latest.zip): zip, 13 MB
+
+## What it adds
+
+- Survival: fishing with a rod, a net or lightning (18 catches), bedrolls and a one-person tent, a smoking tripod, roasted fish and vegetables, dried trees that break into sticks
+- Combat and stealth: horse riding with combat from the saddle, camouflage as a bush, barrel or urn, Hide in Shadows, one-handed spears that can be thrown, belt slots for daggers and potions, oil and spirits that catch fire
+- Scrolls and magic: 29 spell scrolls that cast twice without learning the spell, enchantment scrolls that show their effect first
+- Logistics: rolled hides, potion and scroll boxes, one-click caravan sorting, item rotation with Q, labelled money bags, special backpacks
+- Loot and repair: repair kits for crowbars, nets and traps, more items to dismantle, a price memory for traders, better pelt and magic item prices
+- Social: a caravan fair where visitors buy your goods, a tameable dog, the elves of Brynn with a night quest, a potion that resets skills, animals to pet
+- Interface: a second skill bar, block, dodge, crit and survival bars, every stat explained, Esc to end conversations, right click to skin
+
+## Characters
+
+- Vexlit, the last xvart: sword, shield and spears; towns distrust him
+- Runa, the poacher: a dagger in each hand; stronger with every troll, gulon and moose she hunts
+- Kryz, the drow assassin: strongest while no enemy is fighting him
+- Janz, the plague doctor: brews flasks anywhere and throws them, with 13 Alchemy skills
+
+## Install in short
+
+1. Back up %LOCALAPPDATA%\StoneShard.
+2. In Steam, open Stoneshard, Properties, Betas and pick modbranch.
+3. In the game folder, rename data.win to vanilla.win. Never save over it.
+4. Copy StoneshardOverhaul.sml and any character files into the Mods folder of ModShardLauncher.
+5. In the launcher, open vanilla.win, tick the Overhaul and its characters, click Save and save as modded.win in the game folder. This can take 15 minutes or more.
+6. Start the game from Steam and pick modded.win.
