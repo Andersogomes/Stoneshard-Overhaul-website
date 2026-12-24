@@ -125,6 +125,8 @@ h4{font:700 26px/1.1 "Grenze Gotisch",Georgia,serif;margin:0 0 .4em;color:var(--
 .mod h4{font-size:22px;margin-bottom:.25em}
 .mod a{display:inline-block;margin-top:6px;font-size:15px}
 .prompt{white-space:pre-wrap;background:var(--panel);border:1px solid var(--line);border-radius:2px;padding:16px;font:14px/1.5 Consolas,monospace;color:var(--ink);max-width:90ch;overflow-x:auto}
+.agent{display:grid;grid-template-columns:72px minmax(0,1fr);gap:20px;border:2px solid #d97757;border-radius:4px;background:linear-gradient(100deg,#d9775733,#d9775710);padding:24px;margin-bottom:22px}.agent img{border-radius:16px}.agent h3{margin:0 0 8px;font-size:26px}.agent p{margin:0 0 12px}.agent .btn{margin:0;background:#d97757;color:#1c0f0a}.agent .btn:hover{background:#e88d6f}.agent summary{cursor:pointer;color:#f0b49f;padding:10px 0}
+@media(max-width:600px){.agent{grid-template-columns:minmax(0,1fr);padding:18px}}
 button.btn{cursor:pointer;font:inherit;border:0;margin-top:14px}
 .lb{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:#0a0a10;color:var(--ink)}
 .lb[open]{display:grid;grid-template:auto minmax(0,1fr) auto/minmax(0,1fr)}
@@ -173,7 +175,7 @@ footer.band{padding-bottom:96px}
 @media (max-width:480px){.verren{margin-right:44px}}
 @keyframes sip{to{background-position-x:-4480px}}
 @media (prefers-reduced-motion:reduce){.verren{animation:none}}
-.turn{background:linear-gradient(180deg,#231338,var(--bg) 70%);border-block:1px solid var(--shard)}
+.turn{background:linear-gradient(180deg,#231338,var(--bg) 70%);border:1px solid var(--shard);padding:clamp(16px,3vw,32px);margin:20px 0 32px;scroll-margin-top:calc(var(--nav,58px) + 64px)}.turn h4{font-size:clamp(24px,2.6vw,32px);margin:0 0 .4em}
 .turn-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(20px,4vw,56px);align-items:center;margin-bottom:24px}
 .turn-top p{max-width:62ch;margin:0 0 .7em}.turn-top .new{color:var(--gold);font-size:16px;margin:0 0 6px}
 .turn figure{margin:0 0 18px}.turn .pen{background:#5c5442;border:1px solid var(--line);display:flex;justify-content:center;align-items:center;padding:14px 8px;overflow:hidden}
@@ -187,7 +189,7 @@ footer.band{padding-bottom:96px}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="brand" href="#top"><img class="pix" src="img/shard.png" alt="Stoneshard Overhaul, back to top" width="27" height="54"><span aria-hidden="true">Stoneshard Overhaul</span></a><a href="#letter">The letter</a><a href="#directions">8 directions</a><a href="#modules">Modules</a><a href="#characters">Bonus characters</a><a href="#install">Install</a><a href="#roadmap">Next</a><a href="#feedback">Feedback</a><a href="#support">Support</a></div></nav>
+<nav><div class="wrap"><a class="brand" href="#top"><img class="pix" src="img/shard.png" alt="Stoneshard Overhaul, back to top" width="27" height="54"><span aria-hidden="true">Stoneshard Overhaul</span></a><a href="#characters">New characters</a><a href="#letter">The letter</a><a href="#modules">Modules</a><a href="#directions">8 directions</a><a href="#install">Install</a><a href="#roadmap">Next</a><a href="#feedback">Feedback</a><a href="#support">Support</a></div></nav>
 
 <header class="band" id="top"><div class="wrap hero">
   <div>
@@ -195,11 +197,98 @@ footer.band{padding-bottom:96px}
     <p class="kicker">Devlog #1 · a fan project for Stoneshard</p>
     <h1>Thirty-three mods from one mercenary who never left Aldor</h1>
     <p class="lead">Greetings, mercenaries! Stoneshard Overhaul is a free pack of gameplay mods that fills the quiet moments of a run: fishing at the harbor, smoking meat over a campfire, a fair stall at your caravan, spell scrolls that bite back, a horse and a dog of your own, and four new characters to play.</p>
-    <div class="facts"><div>33<span>gameplay mods in one pack</span></div><div>4<span>bonus playable characters</span></div><div>2,000+<span>hours played by the author</span></div></div>
+    <div class="facts"><div>33<span>gameplay mods in one pack</span></div><div>4<span>new playable characters</span></div><div>2,000+<span>hours played by the author</span></div></div>
     <p><a class="btn" href="#support">Support the project</a> <a class="btn ghost" href="#modules">See every module</a></p>
   </div>
   <figure><video src="img/hero5.mp4" poster="img/hero5_poster.jpg" autoplay muted loop playsinline width="1280" height="720" aria-label="Short clips of the modules: lightning cast from the saddle, a dog fighting crawlers, a scroll used from the inventory and its lightning, a thrown spear, an ambush from the shadows, fishing with rod, net and lightning, a tent by the campfire, the caravan fair, a skill reset, camouflage and rotating items"></video></figure>
 </div></header>
+
+<section class="band letter" id="characters"><div class="wrap" style="display:block">
+  <h2>4 new characters</h2>
+  <p>Separate mods, each with a story and a recorded voice. With the Overhaul installed, their portraits move in conversations: they talk, blink and look around.</p>
+  <div class="chars">
+    <div class="char">
+      <div class="who"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/talk/vexlit_still.png"><img src="img/talk/vexlit.webp" alt="Moving portrait of Vexlit" loading="lazy" width="37" height="50"></picture><div><button type="button" class="voice" data-voice="vexlit" aria-label="Play a line in Vexlit's custom voice"><svg class="pl" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M2 1h2v10H2zM4 2h2v8H4zM6 3h2v6H6zM8 4h1v4H8zM9 5h1v2H9z"/></svg><svg class="on" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M0 4h2v4H0zM2 3h2v6H2zM4 1h2v10H4zM7 4h1v4H7zM9 2h1v2H9zM10 4h1v4h-1zM9 8h1v2H9z"/></svg>Custom voice</button><h3>Vexlit, the last <span class="x">x</span>vart</h3><p><b>He survived the day the adventurers of Baldur's Gate wiped out his village.</b></p></div></div>
+      <div class="tip">
+        <dl><div><dt>Strength</dt><dd>10</dd></div><div><dt>Agility</dt><dd>12</dd></div><div><dt>Perception</dt><dd>10</dd></div><div><dt>Vitality</dt><dd>11</dd></div><div><dt>Willpower</dt><dd>10</dd></div></dl>
+        <p class="trait">Ataaaack!</p>
+        <p>When a fight begins: <i>+10%</i> Weapon Damage and <i>+8%</i> Accuracy for <i>10</i> turns.</p>
+        <p>Each enemy after the first: <i>+4%</i> Block Chance and <i>+2%</i> Dodge Chance, for up to <i>3</i> enemies.</p>
+        <p>Towns distrust a xvart. His Reputation starts at <em>Resentment</em>.</p>
+        <p class="note">Starting skills: Swords, Shields, Spears, Athletics, Warfare, Armored Combat</p>
+      </div>
+      <p>Vexlit grew up in the Hollow, a village of mud huts and stolen cows in the hills south of Baldur's Gate, where his uncle Nexlit was chief. One morning six adventurers walked in. Nobody had sent them. The xvarts ran at them with rusty swords, and the six cut them down, searched the huts, and left with eleven coins and a candle.</p>
+      <p>Nexlit fell first. Old Grekk, a trader who knew every road out of the hills, grabbed young Vexlit by the arm and did not let go until the smoke was far behind them. On the road they found three more who had run: Snikk, Mirga and Borz.</p>
+      <p>Now they are your caravan, starting again in Aldor with a cart and a human banner. The towns call him the Last Xvart, and they do not want him inside. He still remembers all six faces.</p>
+      <ul>
+        <li>Sword, shield and spears, and his own recorded voice: "Ataaaack!", a goblin laugh, and a few words for the humans he fights.</li>
+        <li>Raxivort's Favour grows the longer he stays out of towns and the more humans fall.</li>
+        <li>A quest for Raxivort's flag, hidden in a cave marked on your map, and an altar for the camp.</li>
+      </ul>
+      <figure><video src="img/xvart_quest.mp4" poster="img/xvart_quest_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="The Flag of Raxivort quest: a cave marked on the map, the flag in a chest, and the banner raised over the xvart caravan"></video><figcaption>The Flag of Raxivort: marked on the map, found in a cave, raised over the camp.</figcaption></figure>
+      <p><a href="img/favour.jpg" data-cap="Raxivort's Favour, at the caravan at night.">See Raxivort's Favour in game</a></p>
+      <a href="img/vexlit_select.jpg" data-cap="Vexlit in the Select Character window."><img src="img/vexlit_select.jpg" alt="Vexlit in the Select Character window, with his stats, trait, affinities and story" width="1508" height="1050"></a>
+    </div>
+    <div class="char">
+      <div class="who"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/talk/runa_still.png"><img src="img/talk/runa.webp" alt="Moving portrait of Runa" loading="lazy" width="37" height="50"></picture><div><button type="button" class="voice" data-voice="runa" aria-label="Play a line in Runa's custom voice"><svg class="pl" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M2 1h2v10H2zM4 2h2v8H4zM6 3h2v6H6zM8 4h1v4H8zM9 5h1v2H9z"/></svg><svg class="on" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M0 4h2v4H0zM2 3h2v6H2zM4 1h2v10H4zM7 4h1v4H7zM9 2h1v2H9zM10 4h1v4h-1zM9 8h1v2H9z"/></svg>Custom voice</button><h3>Runa, the poacher</h3><p><b>Hunted for deaths she did not cause.</b></p></div></div>
+      <div class="tip">
+        <dl><div><dt>Strength</dt><dd>10</dd></div><div><dt>Agility</dt><dd>12</dd></div><div><dt>Perception</dt><dd>11</dd></div><div><dt>Vitality</dt><dd>10</dd></div><div><dt>Willpower</dt><dd>10</dd></div></dl>
+        <p class="trait">Big Game</p>
+        <p><i>+1%</i> Dodge Chance, Life Drain and Energy Drain from the start.</p>
+        <p>Each troll: <i>+0.35%</i> Dodge Chance, up to <i>+8%</i>.</p>
+        <p>Each gulon: <i>+0.25%</i> Life Drain, up to <i>+5%</i>.</p>
+        <p>Each moose: <i>+0.2%</i> Energy Drain, up to <i>+5%</i>.</p>
+        <p>On Hunting Grounds: <i>+25%</i> Bonus Range.</p>
+        <p class="note">Starting skills: Daggers, Dual Wielding, Ranged Weapons, Athletics, Warfare, Electromancy, Spears</p>
+      </div>
+      <p>Runa grew up hungry in the forests of Skadia, where every deer belonged to a lord. So she learned to take what she needed: walk without a sound, set a snare in the dark, finish the work with a knife.</p>
+      <p>One winter the lord sent his wardens after her. They followed her tracks deep into the snow, and a great bear found them first. None of them came home. Runa could have run. Instead she waited two nights for the bear and killed it, a dagger in each hand. She still wears its hide.</p>
+      <p>The lord did not believe in the bear. To him, a poacher had murdered his men, and he put a price on her head. Runa crossed the border into Aldor, where nobody knows her name and the war leaves plenty of work for a quiet pair of knives.</p>
+      <ul>
+        <li>Fights with a dagger in each hand and knows her way around a spear.</li>
+        <li>She keeps the old faith of the north. Buy a carved idol from the Skadian trader in Brynn and raise it at the camp for the Skald's Song.</li>
+      </ul>
+      <figure><video src="img/runa_hunt.mp4" poster="img/runa_hunt_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Runa hides as a bush, shoots a saiga with a sling, then ambushes a herd of bison"></video><figcaption>Hidden as a bush: a sling for the saiga, then a surprise for the bison.</figcaption></figure>
+      <a href="img/runa_select.jpg" data-cap="Runa in the Select Character window."><img src="img/runa_select.jpg" alt="Runa in the Select Character window, with her stats, trait, affinities and story" width="1508" height="1050"></a>
+    </div>
+    <div class="char" id="kryz">
+      <div class="who"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/talk/kryz_still.png"><img src="img/talk/kryz.webp" alt="Moving portrait of Kryz" loading="lazy" width="37" height="50"></picture><div><button type="button" class="voice" data-voice="kryz" aria-label="Play a line in Kryz's custom voice"><svg class="pl" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M2 1h2v10H2zM4 2h2v8H4zM6 3h2v6H6zM8 4h1v4H8zM9 5h1v2H9z"/></svg><svg class="on" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M0 4h2v4H0zM2 3h2v6H2zM4 1h2v10H4zM7 4h1v4H7zM9 2h1v2H9zM10 4h1v4h-1zM9 8h1v2H9z"/></svg>Custom voice</button><h3>Kryz, the drow assassin</h3><p><b>The elves of Jacinth say there are no dark elves.</b></p></div></div>
+      <div class="tip">
+        <dl><div><dt>Strength</dt><dd>10</dd></div><div><dt>Agility</dt><dd>12</dd></div><div><dt>Perception</dt><dd>12</dd></div><div><dt>Vitality</dt><dd>10</dd></div><div><dt>Willpower</dt><dd>10</dd></div></dl>
+        <p class="trait">Never Seen</p>
+        <p>While no enemy is fighting him: <i>+30%</i> Weapon Damage, <i>+15%</i> Crit Chance and <i>+25%</i> Crit Efficiency.</p>
+        <p>His kris: <i>+20%</i> Damage to enemies who have not noticed him, <em>-10%</em> to those who have.</p>
+        <p>His vial: <i>3</i> doses, each poisons with the next <i>3</i> hits. Resting fills it again.</p>
+        <p>With <em>2</em> or more enemies fighting him: <em>-10%</em> Weapon Damage.</p>
+        <p class="note">Starting skills: Daggers, Dual Wielding, Ranged Weapons, Athletics, Warfare, Swords</p>
+      </div>
+      <p>Kryz was born under the mountains, in halls where nobody lights a lamp because nobody needs one. He left at sixteen with his mother's dagger and a price on his head.</p>
+      <p>For twenty years he killed for the House of the Azure Thread. He came through windows, never doors, and never took a job with a child in the house. Then the last name on the list was an old clerk who had once hidden him from the guard. Kryz put the dagger away and walked out by the front door.</p>
+      <ul>
+        <li>He knows Hide in Shadows from the start, with the Overhaul or the Camouflage mod.</li>
+      </ul>
+      <!-- Gameplay video of Kryz goes here, in place of the stage, when it is recorded -->
+      <div class="stage"><img src="img/talk/kris.png" alt="Kryz's kris, a wavy dagger" width="135" height="270" loading="lazy"><img src="img/talk/vial.png" alt="The Vial of the Thread, full of green poison" width="135" height="135" loading="lazy"></div>
+    </div>
+    <div class="char" id="janz">
+      <div class="who"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/talk/janz_still.png"><img src="img/talk/janz.webp" alt="Moving portrait of Janz" loading="lazy" width="37" height="50"></picture><div><button type="button" class="voice" data-voice="janz" aria-label="Play a line in Janz's custom voice"><svg class="pl" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M2 1h2v10H2zM4 2h2v8H4zM6 3h2v6H6zM8 4h1v4H8zM9 5h1v2H9z"/></svg><svg class="on" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M0 4h2v4H0zM2 3h2v6H2zM4 1h2v10H4zM7 4h1v4H7zM9 2h1v2H9zM10 4h1v4h-1zM9 8h1v2H9z"/></svg>Custom voice</button><h3>Janz, the plague doctor</h3><p><b>He went back into the village everyone else had nailed shut.</b></p></div></div>
+      <div class="tip">
+        <dl><div><dt>Strength</dt><dd>9</dd></div><div><dt>Agility</dt><dd>10</dd></div><div><dt>Perception</dt><dd>12</dd></div><div><dt>Vitality</dt><dd>9</dd></div><div><dt>Willpower</dt><dd>13</dd></div></dl>
+        <p class="trait">Field Alchemy</p>
+        <p>Brews anywhere, no workbench. Each batch makes <i>2</i> flasks.</p>
+        <p><i>+10%</i> Damage for each different thing wrong with the target: poison, fire, bleeding, vomiting, acid. Each kind counts <i>once</i>.</p>
+        <p><em>Low</em> Strength and Health. Up close, he is in trouble.</p>
+        <p class="note">Starting skills: Ranged Weapons, Staves, Survival, Athletics, Alchemy</p>
+      </div>
+      <p>When the plague reached Hask, the magistrate had the gates nailed shut from the outside, with the doctor's own signature on the order. Janz went back in alone and stayed until there was nobody left to treat.</p>
+      <ul>
+        <li>An old gnome who grinds herbs into potions and throws them: fire, acid, smoke and something rotten.</li>
+        <li>An Alchemy page of his own with 13 skills: throw further, mix two flasks into one, heal with a draft, or let an enemy's trouble spread to his friends.</li>
+        <li>What he brews cannot be sold. It is a way to fight, not a way to get rich.</li>
+      </ul>
+      <div class="stage"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/talk/janz_grinding_still.png"><img src="img/talk/janz_grinding.webp" alt="Janz grinds herbs in a stone mortar" width="238" height="266" loading="lazy"></picture></div>
+    </div>  </div>
+</div></section>
 
 <section class="band letter" id="letter"><div class="wrap">
   <div>
@@ -221,24 +310,6 @@ footer.band{padding-bottom:96px}
       <li>Free. It needs your own copy of Stoneshard; no game files are shared.</li>
       <li>A test version: back up your saves before you try it.</li>
     </ul>
-  </div>
-</div></section>
-
-<section class="band turn" id="directions"><div class="wrap">
-  <div class="turn-top">
-    <div>
-      <p class="new">Coming in 1.19</p>
-      <h2>Every step, in all 8 directions</h2>
-      <p>Walk up the screen and you see your character from behind. Ride down it and the horse comes straight at you. In the next version, everybody turns the way they go, on foot and in the saddle, in the armor, helmet, cloak and pack they are wearing.</p>
-      <p>Your dog and your horse will turn with you when they follow. Press H to whistle, and both of them come.</p>
-    </div>
-    <div class="compass" id="compass" role="group" aria-label="Turn everybody"></div>
-  </div>
-  <figure><div class="pen"><canvas data-turn="walk" role="img" aria-label="Fourteen characters, among them Vexlit, Runa, Kryz and Janz, turning through all eight directions on foot"></canvas></div><figcaption>On foot</figcaption></figure>
-  <figure><div class="pen"><canvas data-turn="ride" role="img" aria-label="The same characters on horseback, turning through all eight directions"></canvas></div><figcaption>In the saddle</figcaption></figure>
-  <div class="turn-two">
-    <figure><div class="pen"><canvas data-turn="dogs" role="img" aria-label="Ten dogs of different breeds, turning through all eight directions"></canvas></div><figcaption>Your dog, following you. Ten of the dogs you can tame.</figcaption></figure>
-    <figure><div class="pen"><canvas data-turn="horse" role="img" aria-label="The saddled brown mare, turning through all eight directions"></canvas></div><figcaption>Your horse, following you</figcaption></figure>
   </div>
 </div></section>
 
@@ -501,13 +572,30 @@ footer.band{padding-bottom:96px}
     </article>
     <div class="grid">
       <div class="card mod"><img class="pix" src="img/icons/pets.png" alt="" width="46" height="80"><div><h4>Pet Animals <span class="ver">1.1</span></h4><p>Right click a friendly animal beside you and pet it: dogs, the cat, horses and the rest of the farmyard.</p></div></div>
-      <div class="card mod"><img class="pix" src="img/talk/runa.webp" alt="" width="59" height="80" loading="lazy"><div><h4>Moving Portraits <span class="ver">1.0</span></h4><p>In conversations your own portrait talks, blinks and looks around. Made for the four bonus characters.</p></div></div>
+      <div class="card mod"><img class="pix" src="img/talk/runa.webp" alt="" width="59" height="80" loading="lazy"><div><h4>Moving Portraits <span class="ver">1.0</span></h4><p>In conversations your own portrait talks, blinks and looks around. Made for the four new characters.</p></div></div>
     </div>
   </section>
 
   <section class="cat" id="ui">
     <h3 class="cat-name">UI &amp; Stats</h3>
     <p class="cat-line">Know your numbers before they kill you.</p>
+<div class="turn" id="directions">
+  <div class="turn-top">
+    <div>
+      <p class="new">Coming in 1.19</p>
+      <h4>Every step, in all 8 directions</h4>
+      <p>Walk up the screen and you see your character from behind. Ride down it and the horse comes straight at you. In the next version, everybody turns the way they go, on foot and in the saddle, in the armor, helmet, cloak and pack they are wearing.</p>
+      <p>Your dog and your horse will turn with you when they follow. Press H to whistle, and both of them come.</p>
+    </div>
+    <div class="compass" id="compass" role="group" aria-label="Turn everybody"></div>
+  </div>
+  <figure><div class="pen"><canvas data-turn="walk" role="img" aria-label="Fourteen characters, among them Vexlit, Runa, Kryz and Janz, turning through all eight directions on foot"></canvas></div><figcaption>On foot</figcaption></figure>
+  <figure><div class="pen"><canvas data-turn="ride" role="img" aria-label="The same characters on horseback, turning through all eight directions"></canvas></div><figcaption>In the saddle</figcaption></figure>
+  <div class="turn-two">
+    <figure><div class="pen"><canvas data-turn="dogs" role="img" aria-label="Ten dogs of different breeds, turning through all eight directions"></canvas></div><figcaption>Your dog, following you. Ten of the dogs you can tame.</figcaption></figure>
+    <figure><div class="pen"><canvas data-turn="horse" role="img" aria-label="The saddled brown mare, turning through all eight directions"></canvas></div><figcaption>Your horse, following you</figcaption></figure>
+  </div>
+</div>
     <article class="feature star plain">
       <figure><video src="img/stats_zoom.mp4" poster="img/stats_zoom_poster.jpg" autoplay muted loop playsinline width="960" height="660" aria-label="Zoom on the block, dodge, crit, sanity and morale bars, then on the Dodge Chance tooltip"></video><figcaption>Block, dodge, crit, sanity and morale at a glance. Then hover a stat to see where every point comes from.</figcaption></figure>
       <div><h4><img class="mini pix" src="img/icons/stats.png" alt="" width="69" height="80">Combat Stats <span class="ver">1.7</span></h4>
@@ -532,109 +620,17 @@ footer.band{padding-bottom:96px}
   </section>
 </div></section>
 
-<section class="band letter" id="characters"><div class="wrap" style="display:block">
-  <h2>Bonus: four characters to play</h2>
-  <p>Separate mods, each with a story and a recorded voice. With the Overhaul installed, their portraits move in conversations: they talk, blink and look around.</p>
-  <div class="chars">
-    <div class="char">
-      <div class="who"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/talk/vexlit_still.png"><img src="img/talk/vexlit.webp" alt="Moving portrait of Vexlit" loading="lazy" width="37" height="50"></picture><div><button type="button" class="voice" data-voice="vexlit" aria-label="Play a line in Vexlit's custom voice"><svg class="pl" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M2 1h2v10H2zM4 2h2v8H4zM6 3h2v6H6zM8 4h1v4H8zM9 5h1v2H9z"/></svg><svg class="on" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M0 4h2v4H0zM2 3h2v6H2zM4 1h2v10H4zM7 4h1v4H7zM9 2h1v2H9zM10 4h1v4h-1zM9 8h1v2H9z"/></svg>Custom voice</button><h3>Vexlit, the last <span class="x">x</span>vart</h3><p><b>He survived the day the adventurers of Baldur's Gate wiped out his village.</b></p></div></div>
-      <div class="tip">
-        <dl><div><dt>Strength</dt><dd>10</dd></div><div><dt>Agility</dt><dd>12</dd></div><div><dt>Perception</dt><dd>10</dd></div><div><dt>Vitality</dt><dd>11</dd></div><div><dt>Willpower</dt><dd>10</dd></div></dl>
-        <p class="trait">Ataaaack!</p>
-        <p>When a fight begins: <i>+10%</i> Weapon Damage and <i>+8%</i> Accuracy for <i>10</i> turns.</p>
-        <p>Each enemy after the first: <i>+4%</i> Block Chance and <i>+2%</i> Dodge Chance, for up to <i>3</i> enemies.</p>
-        <p>Towns distrust a xvart. His Reputation starts at <em>Resentment</em>.</p>
-        <p class="note">Starting skills: Swords, Shields, Spears, Athletics, Warfare, Armored Combat</p>
-      </div>
-      <p>Vexlit grew up in the Hollow, a village of mud huts and stolen cows in the hills south of Baldur's Gate, where his uncle Nexlit was chief. One morning six adventurers walked in. Nobody had sent them. The xvarts ran at them with rusty swords, and the six cut them down, searched the huts, and left with eleven coins and a candle.</p>
-      <p>Nexlit fell first. Old Grekk, a trader who knew every road out of the hills, grabbed young Vexlit by the arm and did not let go until the smoke was far behind them. On the road they found three more who had run: Snikk, Mirga and Borz.</p>
-      <p>Now they are your caravan, starting again in Aldor with a cart and a human banner. The towns call him the Last Xvart, and they do not want him inside. He still remembers all six faces.</p>
-      <ul>
-        <li>Sword, shield and spears, and his own recorded voice: "Ataaaack!", a goblin laugh, and a few words for the humans he fights.</li>
-        <li>Raxivort's Favour grows the longer he stays out of towns and the more humans fall.</li>
-        <li>A quest for Raxivort's flag, hidden in a cave marked on your map, and an altar for the camp.</li>
-      </ul>
-      <figure><video src="img/xvart_quest.mp4" poster="img/xvart_quest_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="The Flag of Raxivort quest: a cave marked on the map, the flag in a chest, and the banner raised over the xvart caravan"></video><figcaption>The Flag of Raxivort: marked on the map, found in a cave, raised over the camp.</figcaption></figure>
-      <p><a href="img/favour.jpg" data-cap="Raxivort's Favour, at the caravan at night.">See Raxivort's Favour in game</a></p>
-      <a href="img/vexlit_select.jpg" data-cap="Vexlit in the Select Character window."><img src="img/vexlit_select.jpg" alt="Vexlit in the Select Character window, with his stats, trait, affinities and story" width="1508" height="1050"></a>
-    </div>
-    <div class="char">
-      <div class="who"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/talk/runa_still.png"><img src="img/talk/runa.webp" alt="Moving portrait of Runa" loading="lazy" width="37" height="50"></picture><div><button type="button" class="voice" data-voice="runa" aria-label="Play a line in Runa's custom voice"><svg class="pl" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M2 1h2v10H2zM4 2h2v8H4zM6 3h2v6H6zM8 4h1v4H8zM9 5h1v2H9z"/></svg><svg class="on" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M0 4h2v4H0zM2 3h2v6H2zM4 1h2v10H4zM7 4h1v4H7zM9 2h1v2H9zM10 4h1v4h-1zM9 8h1v2H9z"/></svg>Custom voice</button><h3>Runa, the poacher</h3><p><b>Hunted for deaths she did not cause.</b></p></div></div>
-      <div class="tip">
-        <dl><div><dt>Strength</dt><dd>10</dd></div><div><dt>Agility</dt><dd>12</dd></div><div><dt>Perception</dt><dd>11</dd></div><div><dt>Vitality</dt><dd>10</dd></div><div><dt>Willpower</dt><dd>10</dd></div></dl>
-        <p class="trait">Big Game</p>
-        <p><i>+1%</i> Dodge Chance, Life Drain and Energy Drain from the start.</p>
-        <p>Each troll: <i>+0.35%</i> Dodge Chance, up to <i>+8%</i>.</p>
-        <p>Each gulon: <i>+0.25%</i> Life Drain, up to <i>+5%</i>.</p>
-        <p>Each moose: <i>+0.2%</i> Energy Drain, up to <i>+5%</i>.</p>
-        <p>On Hunting Grounds: <i>+25%</i> Bonus Range.</p>
-        <p class="note">Starting skills: Daggers, Dual Wielding, Ranged Weapons, Athletics, Warfare, Electromancy, Spears</p>
-      </div>
-      <p>Runa grew up hungry in the forests of Skadia, where every deer belonged to a lord. So she learned to take what she needed: walk without a sound, set a snare in the dark, finish the work with a knife.</p>
-      <p>One winter the lord sent his wardens after her. They followed her tracks deep into the snow, and a great bear found them first. None of them came home. Runa could have run. Instead she waited two nights for the bear and killed it, a dagger in each hand. She still wears its hide.</p>
-      <p>The lord did not believe in the bear. To him, a poacher had murdered his men, and he put a price on her head. Runa crossed the border into Aldor, where nobody knows her name and the war leaves plenty of work for a quiet pair of knives.</p>
-      <ul>
-        <li>Fights with a dagger in each hand and knows her way around a spear.</li>
-        <li>She keeps the old faith of the north. Buy a carved idol from the Skadian trader in Brynn and raise it at the camp for the Skald's Song.</li>
-      </ul>
-      <figure><video src="img/runa_hunt.mp4" poster="img/runa_hunt_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Runa hides as a bush, shoots a saiga with a sling, then ambushes a herd of bison"></video><figcaption>Hidden as a bush: a sling for the saiga, then a surprise for the bison.</figcaption></figure>
-      <a href="img/runa_select.jpg" data-cap="Runa in the Select Character window."><img src="img/runa_select.jpg" alt="Runa in the Select Character window, with her stats, trait, affinities and story" width="1508" height="1050"></a>
-    </div>
-    <div class="char" id="kryz">
-      <div class="who"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/talk/kryz_still.png"><img src="img/talk/kryz.webp" alt="Moving portrait of Kryz" loading="lazy" width="37" height="50"></picture><div><button type="button" class="voice" data-voice="kryz" aria-label="Play a line in Kryz's custom voice"><svg class="pl" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M2 1h2v10H2zM4 2h2v8H4zM6 3h2v6H6zM8 4h1v4H8zM9 5h1v2H9z"/></svg><svg class="on" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M0 4h2v4H0zM2 3h2v6H2zM4 1h2v10H4zM7 4h1v4H7zM9 2h1v2H9zM10 4h1v4h-1zM9 8h1v2H9z"/></svg>Custom voice</button><h3>Kryz, the drow assassin</h3><p><b>The elves of Jacinth say there are no dark elves.</b></p></div></div>
-      <div class="tip">
-        <dl><div><dt>Strength</dt><dd>10</dd></div><div><dt>Agility</dt><dd>12</dd></div><div><dt>Perception</dt><dd>12</dd></div><div><dt>Vitality</dt><dd>10</dd></div><div><dt>Willpower</dt><dd>10</dd></div></dl>
-        <p class="trait">Never Seen</p>
-        <p>While no enemy is fighting him: <i>+30%</i> Weapon Damage, <i>+15%</i> Crit Chance and <i>+25%</i> Crit Efficiency.</p>
-        <p>His kris: <i>+20%</i> Damage to enemies who have not noticed him, <em>-10%</em> to those who have.</p>
-        <p>His vial: <i>3</i> doses, each poisons with the next <i>3</i> hits. Resting fills it again.</p>
-        <p>With <em>2</em> or more enemies fighting him: <em>-10%</em> Weapon Damage.</p>
-        <p class="note">Starting skills: Daggers, Dual Wielding, Ranged Weapons, Athletics, Warfare, Swords</p>
-      </div>
-      <p>Kryz was born under the mountains, in halls where nobody lights a lamp because nobody needs one. He left at sixteen with his mother's dagger and a price on his head.</p>
-      <p>For twenty years he killed for the House of the Azure Thread. He came through windows, never doors, and never took a job with a child in the house. Then the last name on the list was an old clerk who had once hidden him from the guard. Kryz put the dagger away and walked out by the front door.</p>
-      <ul>
-        <li>He knows Hide in Shadows from the start, with the Overhaul or the Camouflage mod.</li>
-      </ul>
-      <!-- Gameplay video of Kryz goes here, in place of the stage, when it is recorded -->
-      <div class="stage"><img src="img/talk/kris.png" alt="Kryz's kris, a wavy dagger" width="135" height="270" loading="lazy"><img src="img/talk/vial.png" alt="The Vial of the Thread, full of green poison" width="135" height="135" loading="lazy"></div>
-    </div>
-    <div class="char" id="janz">
-      <div class="who"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/talk/janz_still.png"><img src="img/talk/janz.webp" alt="Moving portrait of Janz" loading="lazy" width="37" height="50"></picture><div><button type="button" class="voice" data-voice="janz" aria-label="Play a line in Janz's custom voice"><svg class="pl" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M2 1h2v10H2zM4 2h2v8H4zM6 3h2v6H6zM8 4h1v4H8zM9 5h1v2H9z"/></svg><svg class="on" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M0 4h2v4H0zM2 3h2v6H2zM4 1h2v10H4zM7 4h1v4H7zM9 2h1v2H9zM10 4h1v4h-1zM9 8h1v2H9z"/></svg>Custom voice</button><h3>Janz, the plague doctor</h3><p><b>He went back into the village everyone else had nailed shut.</b></p></div></div>
-      <div class="tip">
-        <dl><div><dt>Strength</dt><dd>9</dd></div><div><dt>Agility</dt><dd>10</dd></div><div><dt>Perception</dt><dd>12</dd></div><div><dt>Vitality</dt><dd>9</dd></div><div><dt>Willpower</dt><dd>13</dd></div></dl>
-        <p class="trait">Field Alchemy</p>
-        <p>Brews anywhere, no workbench. Each batch makes <i>2</i> flasks.</p>
-        <p><i>+10%</i> Damage for each different thing wrong with the target: poison, fire, bleeding, vomiting, acid. Each kind counts <i>once</i>.</p>
-        <p><em>Low</em> Strength and Health. Up close, he is in trouble.</p>
-        <p class="note">Starting skills: Ranged Weapons, Staves, Survival, Athletics, Alchemy</p>
-      </div>
-      <p>When the plague reached Hask, the magistrate had the gates nailed shut from the outside, with the doctor's own signature on the order. Janz went back in alone and stayed until there was nobody left to treat.</p>
-      <ul>
-        <li>An old gnome who grinds herbs into potions and throws them: fire, acid, smoke and something rotten.</li>
-        <li>An Alchemy page of his own with 13 skills: throw further, mix two flasks into one, heal with a draft, or let an enemy's trouble spread to his friends.</li>
-        <li>What he brews cannot be sold. It is a way to fight, not a way to get rich.</li>
-      </ul>
-      <div class="stage"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/talk/janz_grinding_still.png"><img src="img/talk/janz_grinding.webp" alt="Janz grinds herbs in a stone mortar" width="238" height="266" loading="lazy"></picture></div>
-    </div>  </div>
-</div></section>
-
 <section class="band" id="install"><div class="wrap">
   <h2>Install in a few minutes</h2>
   <p><a class="btn" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.18.zip" data-get>Download Stoneshard Overhaul 1.18</a></p>
   <p class="note">Test version, zip, 13 MB. Inside: the Overhaul, the four characters and a short install guide.</p>
-  <ol class="steps">
-    <li>Back up your saves first: this is a test version. Press Windows + R, paste <b>%LOCALAPPDATA%\StoneShard</b>, and copy the <b>characters_v1</b> folder somewhere safe.</li>
-    <li>In Steam, right click Stoneshard, open <b>Properties → Betas</b> and pick <b>modbranch</b>. Let it update. The version at the top right of the game should end in <b>-vm</b>.</li>
-    <li>Download <a href="https://github.com/ModShardTeam/ModShardLauncher/releases/download/v0.13.2.0/msl.zip"><b>msl.zip</b></a> (ModShardLauncher 0.13.2.0, the version these mods are made for) and extract it anywhere. If it opens a console and closes at once, install the <a href="https://dotnet.microsoft.com/download/dotnet/6.0">.NET Desktop Runtime 6.0</a>.</li>
-    <li>Open the game folder (<b>Manage → Browse local files</b>) and rename <b>data.win</b> to <b>vanilla.win</b>.</li>
-    <li>Unzip the pack. Put <b>StoneshardOverhaul.sml</b>, plus the character mods you want (<b>A08</b> is Runa, <b>A17</b> Vexlit, <b>A36</b> Kryz, <b>A39</b> Janz), in the launcher's <b>Mods</b> folder.</li>
-    <li>Start <b>ModShardLauncher.exe</b>, click the anvil (Mods), then the folder button at the top left, and pick <b>vanilla.win</b>. Tick the mods and click Save; save as <b>modded.win</b> in the game folder.</li>
-    <li>Start the game from Steam. It asks which .win file to use: pick <b>modded.win</b>.</li>
-  </ol>
-  <p class="note">On Linux, follow the <a href="https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html#linux-setup-instructions">launcher's Linux guide</a> (Bottles, with the Windows version of the game). After a game update, Steam puts back a new data.win: rename it to vanilla.win again and patch again. Use the Overhaul or the separate mods, never both at once. Full guide: <a href="https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html">Installing Mods, by the ModShardLauncher team</a>.</p>
-  <h3 style="margin-top:28px">Or let your AI agent do it</h3>
-  <p>Using an AI agent with access to your computer? Copy this prompt into it. It follows the same steps and asks before changing anything.</p>
+  <div class="tip" style="margin-top:22px"><p><b>We recommend having <span style="color:#f2b632;font-size:1.25em">ONLY</span> Stoneshard Overhaul and its characters installed.</b> Other mods can change the same parts of the game, and then the launcher may stop with an error or the game may crash. If you have other mods in the launcher, leave them unticked. <b>Import Characters</b>, coming in 1.19 to copy your characters from the normal game, will also need this to work properly.</p></div>
+  <div class="agent">
+    <img src="img/claude.webp" alt="Claude" width="72" height="72" loading="lazy">
+    <div><h3>The easy way: install it with Claude</h3>
+    <p>Copy this prompt into Claude, in the desktop app or Claude Code, or into another AI agent with access to your computer. It guides you through the steps below, moves the files for you and asks before changing anything.</p>
+    <p><button class="btn" type="button" id="copyPrompt">Copy the prompt</button></p>
+    <details><summary>Read the prompt</summary>
   <pre class="prompt" id="agentPrompt">Help me install the Stoneshard Overhaul mod pack (a fan project) on this computer.
 Steps, in order. Tell me what you are about to do and wait for my OK before each change.
 1. Find my Stoneshard game folder (Steam: Manage → Browse local files). Check that the game is on the "modbranch" beta (its version ends in -vm). If not, tell me how to switch in Steam → Properties → Betas. Do not change Steam settings yourself.
@@ -642,10 +638,22 @@ Steps, in order. Tell me what you are about to do and wait for my OK before each
 3. Check for ModShardLauncher. If it is missing, tell me to download version 0.13.2.0 from https://github.com/ModShardTeam/ModShardLauncher/releases/download/v0.13.2.0/msl.zip; do not download anything without my OK. It needs the .NET Desktop Runtime 6.0.
 4. In the game folder, rename data.win to vanilla.win. If vanilla.win already exists, stop and ask me: never overwrite it.
 5. Ask me for the pack I downloaded from the website (Stoneshard-Overhaul-1.18.zip) and unzip it. Put StoneshardOverhaul.sml (and the character mods I choose: A08 is Runa, A17 Vexlit, A36 Kryz, A39 Janz) in the launcher's Mods folder.
-6. Tell me to open ModShardLauncher.exe, click the anvil, then the folder button, pick vanilla.win, tick the mods, click Save and save as modded.win in the game folder. I click the buttons myself.
+6. Tell me to open ModShardLauncher.exe, click the anvil, then the folder button, pick vanilla.win, tick only the Overhaul and its characters (no other mods), click Save and save as modded.win in the game folder. I click the buttons myself.
 7. When I start the game, it asks which .win file to use: I pick modded.win.
 Rules: the game must be closed while you work. Never share or upload any .win file: they are the game's own files. Use either the Overhaul or the separate mods, never both. After a game update, Steam brings back a new data.win: rename it to vanilla.win again and patch again. Official guide: https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html</pre>
-  <p><button class="btn ghost" type="button" id="copyPrompt">Copy the prompt</button></p>
+    </details></div>
+  </div>
+  <h3 style="margin:30px 0 14px">Or do it yourself</h3>
+  <ol class="steps">
+    <li>Back up your saves first: this is a test version. Press Windows + R, paste <b>%LOCALAPPDATA%\StoneShard</b>, and copy the <b>characters_v1</b> folder somewhere safe.</li>
+    <li>In Steam, right click Stoneshard, open <b>Properties → Betas</b> and pick <b>modbranch</b>. Let it update. The version at the top right of the game should end in <b>-vm</b>.</li>
+    <li>Download <a href="https://github.com/ModShardTeam/ModShardLauncher/releases/download/v0.13.2.0/msl.zip"><b>msl.zip</b></a> (ModShardLauncher 0.13.2.0, the version these mods are made for) and extract it anywhere. If it opens a console and closes at once, install the <a href="https://dotnet.microsoft.com/download/dotnet/6.0">.NET Desktop Runtime 6.0</a>.</li>
+    <li>Open the game folder (<b>Manage → Browse local files</b>) and rename <b>data.win</b> to <b>vanilla.win</b>.</li>
+    <li>Unzip the pack. Put <b>StoneshardOverhaul.sml</b>, plus the character mods you want (<b>A08</b> is Runa, <b>A17</b> Vexlit, <b>A36</b> Kryz, <b>A39</b> Janz), in the launcher's <b>Mods</b> folder.</li>
+    <li>Start <b>ModShardLauncher.exe</b>, click the anvil (Mods), then the folder button at the top left, and pick <b>vanilla.win</b>. Tick only the Overhaul and its characters and click Save; save as <b>modded.win</b> in the game folder.</li>
+    <li>Start the game from Steam. It asks which .win file to use: pick <b>modded.win</b>.</li>
+  </ol>
+  <p class="note">On Linux, follow the <a href="https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html#linux-setup-instructions">launcher's Linux guide</a> (Bottles, with the Windows version of the game). After a game update, Steam puts back a new data.win: rename it to vanilla.win again and patch again. Use the Overhaul or the separate mods, never both at once. Full guide: <a href="https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html">Installing Mods, by the ModShardLauncher team</a>.</p>
   
 </div></section>
 
