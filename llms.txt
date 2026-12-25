@@ -1,11 +1,11 @@
 # Stoneshard Overhaul
 
-> A free, unofficial fan-made mod pack for the PC game Stoneshard, by Xvart. One mod with 33 gameplay modules, plus four optional playable characters. Current version: 1.18, a test version.
+> A free, unofficial fan-made mod pack for the PC game Stoneshard, by Xvart. One mod with 36 gameplay modules, plus five optional playable characters. Current version: 1.21, a test version.
 
 - It needs your own copy of Stoneshard on Steam, on the "modbranch" beta (0.9.4.25-vm), and ModShardLauncher 0.13.2.0.
 - It is free. Donations are optional.
 - Recommended without other mods: they can change the same parts of the game.
-- Back up your saves first, and start a new character.
+- Back up your saves first. Start a new character, or use Import Characters in the Play menu to copy one from the normal game.
 - Stoneshard belongs to Ink Stains Games. This project is not affiliated with them.
 - Code and texts were written with Claude, new pixel art was made with PixelLab, and the voices with ElevenLabs. Design and testing by Xvart.
 
@@ -13,24 +13,25 @@
 
 - [Stoneshard Overhaul](https://xvarts.github.io/Stoneshard-Overhaul-website/): every module with pictures and videos, the characters, the install steps and the download
 - [How to install Stoneshard mods](https://xvarts.github.io/Stoneshard-Overhaul-website/install-stoneshard-mods/): modbranch, ModShardLauncher and fixes for common problems, useful for any Stoneshard mod
-- [Download the latest version](https://xvarts.github.io/Stoneshard-Overhaul-website/download/Stoneshard-Overhaul-latest.zip): zip, 13 MB
+- [Download the latest version](https://xvarts.github.io/Stoneshard-Overhaul-website/download/Stoneshard-Overhaul-latest.zip): zip, 14 MB
 
 ## What it adds
 
 - Survival: fishing with a rod, a net or lightning (18 catches), bedrolls and a one-person tent, a smoking tripod, roasted fish and vegetables, dried trees that break into sticks
-- Combat and stealth: horse riding with combat from the saddle, camouflage as a bush, barrel or urn, Hide in Shadows, one-handed spears that can be thrown, belt slots for daggers and potions, oil and spirits that catch fire
+- Combat and stealth: horse riding with combat from the saddle, camouflage as a bush, barrel or urn, Hide in Shadows, a Backstab skill for every character, one-handed spears that can be thrown, belt slots for daggers and potions, oil and spirits that catch fire
 - Scrolls and magic: 29 spell scrolls that cast twice without learning the spell, enchantment scrolls that show their effect first
 - Logistics: rolled hides, potion and scroll boxes, one-click caravan sorting, item rotation with Q, labelled money bags, special backpacks
-- Loot and repair: repair kits for crowbars, nets and traps, more items to dismantle, a price memory for traders, better pelt and magic item prices
+- Loot and repair: repair kits for crowbars, nets and traps, more items to dismantle, 15 rare magic hammers in the hardest dungeons, trader prices compared with the average, better pelt and magic item prices
 - Social: a caravan fair where visitors buy your goods, a tameable dog, the elves of Brynn with a night quest, a potion that resets skills, animals to pet
-- Interface: a second skill bar, block, dodge, crit and survival bars, every stat explained, Esc to end conversations, right click to skin
+- Interface: characters that turn in all 8 directions, on foot and on the horse, Import Characters, a second skill bar, block, dodge, crit and survival bars, every stat explained, Esc to end conversations, right click to skin
 
 ## Characters
 
+- Thor, the thunder god: hammers and maces only; throws Mjolnir and it comes back
 - Vexlit, the last xvart: sword, shield and spears; towns distrust him
 - Runa, the poacher: a dagger in each hand; stronger with every troll, gulon and moose she hunts
 - Kryz, the drow assassin: strongest while no enemy is fighting him
-- Janz, the plague doctor: brews flasks anywhere and throws them, with 13 Alchemy skills
+- Janz, the plague doctor: brews flasks anywhere and throws them, with 14 Field Brewing skills that any character can learn
 
 ## Install in short
 
