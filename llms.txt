@@ -1,6 +1,6 @@
 # Stoneshard Overhaul
 
-> A free, unofficial fan-made mod pack for the PC game Stoneshard, by Xvart. One mod with 36 gameplay modules, plus five optional playable characters. Current version: 1.21, a test version.
+> A free, unofficial fan-made mod pack for the PC game Stoneshard, by Xvart. One mod with 38 gameplay modules, plus five optional playable characters. Current version: 1.22, a test version.
 
 - It needs your own copy of Stoneshard on Steam, on the "modbranch" beta (0.9.4.25-vm), and ModShardLauncher 0.13.2.0.
 - It is free. Donations are optional.
@@ -31,7 +31,7 @@
 - Vexlit, the last xvart: sword, shield and spears; towns distrust him
 - Runa, the poacher: a dagger in each hand; stronger with every troll, gulon and moose she hunts
 - Kryz, the drow assassin: strongest while no enemy is fighting him
-- Janz, the plague doctor: brews flasks anywhere and throws them, with 14 Field Brewing skills that any character can learn
+- Janz, the plague doctor: brews flasks anywhere and throws them, with 14 Herbalism skills that any character can learn
 
 ## Install in short
 
