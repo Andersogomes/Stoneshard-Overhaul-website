@@ -155,7 +155,7 @@ form[aria-disabled=true]{opacity:.55}
 @media(max-width:820px){.lb-stage{padding:0 8px}.lb-prev,.lb-next{top:auto;bottom:12px;transform:none}.lb-cap{padding:12px 72px 24px;min-height:84px}.brand span{display:none}.hero,.letter .wrap,.feature,.star.flip,.support .wrap{grid-template-columns:minmax(0,1fr)}.cat:nth-of-type(even) .feature figure,.cat .feature.star.flip figure{order:0}.road div{grid-template-columns:minmax(0,1fr)}}
 .float{position:fixed;right:18px;bottom:18px;z-index:6;display:flex;gap:10px}
 .beer.get{background:var(--shard);color:#fff}
-.float .off{display:none}
+.float .off{display:none}.char video.act{display:block;width:100%;height:auto;margin:14px 0;border:1px solid var(--line)}
 .beer.get:hover{background:#8a1fff}
 @media (max-width:480px){.float{right:12px;bottom:12px;gap:8px}.float .beer{padding:8px 14px 8px 12px;gap:8px}}
 .beer{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:8px 18px 8px 14px;border-radius:999px;background:#ffd23f;color:#2a1606;font-weight:700;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.5)}
@@ -175,7 +175,16 @@ footer.band{padding-bottom:96px}
 @media(max-width:480px){.who{grid-template-columns:111px minmax(0,1fr);gap:16px}.char .who img{width:111px}}
 .stage{display:flex;gap:36px;align-items:flex-end;justify-content:center;height:300px;margin-bottom:18px;background:var(--bg);border:1px solid var(--line);padding:18px}
 .char .stage img{margin:0;image-rendering:pixelated;max-width:none}
-@media print{.float{display:none}}
+@media print{.float,.more{display:none}}
+.more{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:48px;margin:20px 0 0;padding:10px 18px;background:transparent;border:1px solid var(--line);border-radius:2px;color:var(--glow);font:600 17px/1.3 Spectral,Georgia,serif;cursor:pointer}
+.more:hover{border-color:var(--glow);background:var(--panel)}.more:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#characters .cast{grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-flow:row dense;gap:0 16px}#characters .mini,.about:not([hidden]){margin-bottom:16px}#characters .mini{display:flex;flex-direction:column;padding:18px}.mini.open{border-color:var(--gold)!important}
+.mini .who{display:flex;flex-direction:column;align-items:stretch;gap:14px;flex:1;margin:0}.mini .who picture{align-self:center}.mini .who img{width:111px;align-self:center}.mini .who>div{align-self:auto;flex:1}.mini .who h3{font-size:25px}.mini .who p{font-size:16px;line-height:1.45}.mini .who .new{margin:0 0 4px}.mini .who p:not(.new){margin-bottom:14px}.mini .who div>.voice{margin:auto 0 0}.mini .more{margin-top:16px}
+.about{grid-column:1/-1}.about:not([hidden]){display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,3vw,40px);background:#30303b;border:1px solid var(--gold);padding:clamp(18px,2.4vw,30px)}.about .stage{margin:0;height:300px}.about .stage img{margin:0;image-rendering:pixelated;max-width:none}.about figure{margin:0 0 18px}
+@media(max-width:1100px){#characters .cast{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:820px){.about:not([hidden]){grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){#characters .cast{grid-template-columns:minmax(0,1fr)}#characters .mini{padding:14px}.mini .who{flex-direction:row;align-items:center}.mini .who img{width:74px}.mini .more{margin-top:10px;min-height:44px;padding:6px}.mini .who p:not(.new){margin-bottom:0}.mini .who div>.voice{margin-top:10px}}
+.more svg{flex:none}.more[aria-expanded=true] svg{transform:rotate(180deg)}.char .more{border-color:#4a4a59}.char .more:hover{background:var(--bg)}.letter blockquote .more{margin:0 0 1em;font-style:normal}
 .verren{width:140px;height:152px;margin:0 84px -44px auto;position:relative;z-index:1;pointer-events:none;background:url(img/verren_beer.png) 0 0/4480px 152px no-repeat;image-rendering:pixelated;animation:sip 4s steps(32) infinite}
 @media (max-width:480px){.verren{margin-right:44px}}
 @keyframes sip{to{background-position-x:-4480px}}
@@ -211,11 +220,11 @@ footer.band{padding-bottom:96px}
 
 <section class="band letter" id="characters"><div class="wrap" style="display:block">
   <h2>5 new characters</h2>
-  <p>Separate mods, each with a story of its own. Vexlit, Runa, Kryz and Janz also have recorded voices, and with the Overhaul installed their portraits move in conversations: they talk, blink and look around.</p>
-  <div class="chars">
+  <p>Separate mods, each with a story of its own. All five have recorded voices (Thor's arrives in the game with 1.22), and with the Overhaul installed their portraits move in conversations: they talk, blink and look around.</p>
+  <div class="chars" id="cast">
     <div class="char wide" id="thor">
       <div>
-        <div class="who"><img src="img/talk/thor_still.png" alt="Portrait of Thor" width="37" height="50"><div><p class="new">New in 1.21</p><h3>Thor, the thunder god</h3><p><b>He fell for nine days, and landed in the mud of Aldor.</b></p></div></div>
+        <div class="who"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/talk/thor_still.png"><img src="img/talk/thor.png" alt="Moving portrait of Thor" width="37" height="50"></picture><div><button type="button" class="voice" data-voice="thor" data-lines="4" aria-label="Play a line in Thor's custom voice"><svg class="pl" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M2 1h2v10H2zM4 2h2v8H4zM6 3h2v6H6zM8 4h1v4H8zM9 5h1v2H9z"/></svg><svg class="on" viewBox="0 0 12 12" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M0 4h2v4H0zM2 3h2v6H2zM4 1h2v10H4zM7 4h1v4H7zM9 2h1v2H9zM10 4h1v4h-1zM9 8h1v2H9z"/></svg>Custom voice</button><h3>Thor, the thunder god</h3><p><b>He fell for nine days, and landed in the mud of Aldor.</b></p></div></div>
         <div class="tip">
           <dl><div><dt>Strength</dt><dd>13</dd></div><div><dt>Agility</dt><dd>8</dd></div><div><dt>Perception</dt><dd>11</dd></div><div><dt>Vitality</dt><dd>13</dd></div><div><dt>Willpower</dt><dd>8</dd></div></dl>
           <p class="trait">Son of Odin</p>
@@ -234,7 +243,9 @@ footer.band{padding-bottom:96px}
           <li>Odin heals him, Loki makes an enemy look like him, and Ragnar comes back for one more battle.</li>
           <li><b>Ragnarok:</b> lightning on up to five enemies in sight.</li>
           <li>All six are on Asgard, a skill page only he has.</li>
+          <li>Coming with 1.22, his own recorded voice: "Back to my hand, Mjolnir!", a war cry, and little patience for what this land can send.</li>
         </ul>
+        <video class="act" src="img/thor_leap.mp4" poster="img/thor_leap_poster.jpg" muted loop playsinline autoplay preload="none" width="960" height="540" aria-label="Thor leaps at a gang of poachers, lands with lightning, and says: Not today, Valkyries"></video>
         <div class="stage"><img src="img/talk/mjolnir.png" alt="Mjolnir, a short heavy hammer" width="216" height="216" loading="lazy"></div>
       </div>
     </div>
@@ -309,15 +320,16 @@ footer.band{padding-bottom:96px}
         <p>Brews anywhere, no workbench. Each batch makes <i>2</i> flasks.</p>
         <p><i>+10%</i> Damage for each different thing wrong with the target: poison, fire, bleeding, vomiting, acid. Each kind counts <i>once</i>.</p>
         <p><em>Low</em> Strength and Health. Up close, he is in trouble.</p>
-        <p class="note">Starting skills: Ranged Weapons, Staves, Survival, Athletics, Field Brewing</p>
+        <p class="note">Starting skills: Ranged Weapons, Staves, Survival, Athletics, Herbalism</p>
       </div>
       <p>When the plague reached Hask, the magistrate had the gates nailed shut from the outside, with the doctor's own signature on the order. Janz went back in alone and stayed until there was nobody left to treat.</p>
       <ul>
         <li>An old gnome who grinds herbs into potions and throws them: fire, acid, smoke and something rotten.</li>
-        <li>A Field Brewing page with 14 skills: throw further, mix two flasks into one, heal with a draft, or let an enemy's trouble spread to his friends. With his file installed any character can learn it, but Janz starts ahead.</li>
+        <li>A Herbalism page with 14 skills: throw further, mix two flasks into one, heal with a draft, or let an enemy's trouble spread to his friends. With his file installed any character can learn it, but Janz starts ahead.</li>
         <li>Starts with the Physician Belt: four flasks, no weapons.</li>
         <li>What he brews cannot be sold. It is a way to fight, not a way to get rich.</li>
       </ul>
+      <video class="act" src="img/janz_fire.mp4" poster="img/janz_fire_poster.jpg" muted loop playsinline autoplay preload="none" width="960" height="540" aria-label="Janz throws oil and then fire at a gang, and asks who is next"></video>
       <div class="stage"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/talk/janz_grinding_still.png"><img src="img/talk/janz_grinding.webp" alt="Janz grinds herbs in a stone mortar" width="238" height="266" loading="lazy"></picture></div>
     </div>  </div>
 </div></section>
@@ -373,6 +385,7 @@ footer.band{padding-bottom:96px}
         </ul>
         <p><a href="img/bedroll.jpg" data-cap="Camping: the Small Bedroll recipe.">See the bedroll recipe</a></p></div>
     </article>
+    <div class="low">
     <article class="feature star plain">
       <figure><video src="img/smoking.mp4" poster="img/smoking_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="A smoking tripod built over a campfire, raw meat hung on it, then the smoked meat, and the same meat burnt after hanging too long"></video><figcaption>Built, hung, smoked, and then forgotten for too long.</figcaption></figure>
       <div><h4><img class="mini pix" src="img/icons/tripod.png" alt="" width="62" height="80">Smoking Tripod <span class="ver">1.6</span></h4>
@@ -410,6 +423,7 @@ footer.band{padding-bottom:96px}
           <li>Stumps and fallen trunks stay as they are.</li>
         </ul></div>
     </article>
+    </div>
   </section>
 
   <section class="cat" id="combat">
@@ -437,7 +451,7 @@ footer.band{padding-bottom:96px}
         </ul>
         <p><a href="img/camo.jpg" data-cap="Camouflage: the tooltip shows your chance to stay hidden at each distance.">See your chance to stay hidden</a></p></div>
     </article>
-    <article class="feature star plain">
+    <article class="feature star">
       <figure><video src="img/shadows.mp4" poster="img/shadows_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Runa, dark and see-through, slips past monsters in a mine and attacks one from behind"></video><figcaption>Slipping past the monsters in a dark mine.</figcaption></figure>
       <div><h4><img class="mini pix" src="img/icons/shadows.png" alt="" width="45" height="80">Hide in Shadows <span class="ver">part of Camouflage 1.5</span></h4>
         <ul>
@@ -446,7 +460,8 @@ footer.band{padding-bottom:96px}
           <li>You make half the noise, so you can choose your target.</li>
         </ul></div>
     </article>
-    <article class="feature star plain flip">
+    <div class="low">
+    <article class="feature star plain">
       <figure><video src="img/spear.mp4" poster="img/spear_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="A spear thrown at a training dummy at the camp"></video><figcaption>A spear thrown at the camp dummy.</figcaption></figure>
       <div><h4><img class="mini pix" src="img/icons/spears.png" alt="" width="44" height="80">One-Handed Spears <span class="ver">1.3</span></h4>
         <ul>
@@ -455,7 +470,7 @@ footer.band{padding-bottom:96px}
           <li>Pick it up again and keep fighting.</li>
         </ul></div>
     </article>
-    <article class="feature star plain">
+    <article class="feature star plain flip">
       <figure><video src="img/belt3.mp4" poster="img/belt3_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Flasks, a hatchet and a dagger dragged into the belt slots under the inventory while they appear on the left of the screen, then two daggers thrown at a training dummy"></video><figcaption>What you hang on the belt also shows on the left of the screen, ready to use. Then two dagger throws.</figcaption></figure>
       <div><h4><img class="mini pix" src="img/icons/belt.png" alt="" width="53" height="80">Daggers &amp; Potions Belt <span class="ver">2.4</span></h4>
         <ul>
@@ -467,6 +482,7 @@ footer.band{padding-bottom:96px}
     <div class="grid">
       <div class="card mod"><img class="pix" src="img/icons/backstab.png" alt="" width="83" height="80"><div><h4>Backstab <span class="ver">1.2</span></h4><p>A skill for every character. Strike from behind an enemy who has not noticed you: <strong>25% more damage, 50% with a dagger</strong>. A hood over the enemy shows when you stand at its back.</p></div></div>
       <div class="card mod"><img class="pix" src="img/icons/fire.png" alt="" width="49" height="80"><div><h4>Fire and Flammables <span class="ver">1.3</span></h4><p>Soak an enemy in oil or strong spirits. The first fire damage sets them ablaze: a spell, a trap, or <strong>a hit from a weapon enchanted with fire</strong>.</p></div></div>
+    </div>
     </div>
   </section>
 
@@ -485,7 +501,8 @@ footer.band{padding-bottom:96px}
         </ul>
         <p><a href="img/scrolls29.png" data-cap="Spell Scrolls: all 29 scrolls.">See all 29 scrolls</a></p></div>
     </article>
-    <article class="feature star plain flip">
+    <div class="low">
+    <article class="feature star plain">
       <figure><video src="img/enchant_scrolls.mp4" poster="img/enchant_scrolls_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Hovering enchantment scrolls at the alchemist, each tooltip showing its effect"></video><figcaption>Every scroll tells you its effect before you buy it.</figcaption></figure>
       <div><h4><img class="mini pix" src="img/icons/enchant.png" alt="" width="47" height="80">Enchant Scrolls <span class="ver">1.2</span></h4>
         <ul>
@@ -494,6 +511,7 @@ footer.band{padding-bottom:96px}
           <li>Know if it is for a weapon, or for armour, a shield or jewellery.</li>
         </ul></div>
     </article>
+    </div>
   </section>
 
   <section class="cat" id="logistics">
@@ -508,7 +526,16 @@ footer.band{padding-bottom:96px}
           <li>Unroll it whenever you need it. Nothing is lost.</li>
         </ul></div>
     </article>
-    <article class="feature star plain flip">
+    <article class="feature star flip">
+      <figure><video src="img/rotate.mp4" poster="img/rotate_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="A spear too tall for the bag is turned on its side with the Q key and fits in the last row, then a rolled hide does the same"></video><figcaption>Too tall for the bag? Q. Drawn with the game's own item pictures.</figcaption></figure>
+      <div><h4><img class="mini pix" src="img/icons/rotate.png" alt="" width="62" height="80">Rotate Items <span class="ver">1.2</span></h4>
+        <ul>
+          <li>Press Q while dragging to turn an item on its side.</li>
+          <li>Long weapons and rolled hides fit in the gaps you have left.</li>
+        </ul></div>
+    </article>
+    <div class="low">
+    <article class="feature star plain">
       <figure><video src="img/potion_box.mp4" poster="img/potion_box_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Bottles moved from the caravan storage into the marked places of a Potion Box"></video><figcaption>Filling a Potion Box from the caravan storage.</figcaption></figure>
       <div><h4><img class="mini pix" src="img/icons/boxes.png" alt="" width="51" height="80">Potion and Scroll Boxes <span class="ver">1.2</span></h4>
         <ul>
@@ -517,7 +544,7 @@ footer.band{padding-bottom:96px}
         </ul>
         <a href="img/boxart.png" data-cap="Potion and Scroll Boxes, open and closed."><img src="img/boxart.png" alt="Potion and scroll boxes, open and closed" loading="lazy" width="1600" height="400"></a></div>
     </article>
-    <article class="feature star plain">
+    <article class="feature star plain flip">
       <figure><video src="img/reorder.mp4" poster="img/reorder_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Four messy storage tabs. One click on the reorder button, and every item flies to its own tab: Sell, Supplies, Gear or Treasures"></video><figcaption>One click for all four tabs. Drawn with the game's own item pictures.</figcaption></figure>
       <div><h4><img class="mini pix" src="img/icons/reorder.png" alt="" width="72" height="80">Reorder by Type <span class="ver">1.4</span></h4>
         <ul>
@@ -527,18 +554,11 @@ footer.band{padding-bottom:96px}
           <li>Right click an item to mark it for sale, and it goes to Sell.</li>
         </ul></div>
     </article>
-    <article class="feature star plain flip">
-      <figure><video src="img/rotate.mp4" poster="img/rotate_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="A spear too tall for the bag is turned on its side with the Q key and fits in the last row, then a rolled hide does the same"></video><figcaption>Too tall for the bag? Q. Drawn with the game's own item pictures.</figcaption></figure>
-      <div><h4><img class="mini pix" src="img/icons/rotate.png" alt="" width="62" height="80">Rotate Items <span class="ver">1.2</span></h4>
-        <ul>
-          <li>Press Q while dragging to turn an item on its side.</li>
-          <li>Long weapons and rolled hides fit in the gaps you have left.</li>
-        </ul></div>
-    </article>
     <div class="grid">
       <div class="card mod"><img class="pix" src="img/icons/bags.png" alt="" width="66" height="80"><div><h4>Money Bag Labels <span class="ver">1.7</span></h4><p>Label money bags and caskets. A labelled bag collects only its own kind of valuables, by itself.</p><a href="img/bags.jpg" data-cap="Money Bag Labels: labelled bags in the caravan storage.">See it in game</a></div></div>
       <div class="card mod"><img class="pix" src="img/icons/backpacks.png" alt="" width="59" height="80"><div><h4>Special Backpacks <span class="ver">1.0</span></h4><p>Every trade gets a pack worth wearing. The Trapper's makes traps hit harder, the Burglar's opens locks, the Treasure Hunter's carries a burning torch. What they hold sits in quick slots, one click away.</p></div></div>
       <div class="card mod"><img class="pix" src="img/icons/usebags.png" alt="" width="67" height="80"><div><h4>Use From Bags <span class="ver">1.1</span></h4><p>Use and throw items straight from an open backpack.</p></div></div>
+    </div>
     </div>
   </section>
 
@@ -553,7 +573,8 @@ footer.band{padding-bottom:96px}
           <li>Right click the kit, pick Apply, then click the worn tool.</li>
           <li>Your favorite crowbar no longer ends up in the trash.</li>
         </ul></div>
-    </article>    <article class="feature star plain flip">
+    </article>
+    <article class="feature star flip">
       <figure><img class="pix" src="img/hammers.png" alt="Fifteen magic hammers, each with its own head and color" width="810" height="486" loading="lazy" style="display:block;width:100%;height:auto;background:var(--bg);border:1px solid var(--line)"><figcaption>All fifteen. No shop sells them.</figcaption></figure>
       <div><h4>Rare Hammers <span class="ver">1.0</span></h4>
         <ul>
@@ -562,18 +583,20 @@ footer.band{padding-bottom:96px}
           <li>You will not find the same one twice until you have found them all.</li>
         </ul></div>
     </article>
+    <div class="low">
     <div class="grid">
       <div class="card mod"><img class="pix" src="img/icons/dismantle.png" alt="" width="62" height="80"><div><h4>Dismantle More <span class="ver">1.1</span></h4><p>With the skill, dismantle weapons, shields, rings, amulets and nets too.</p></div></div>
       <div class="card mod"><img class="pix" src="img/icons/loot.png" alt="" width="46" height="80"><div><h4>Loot Condition <span class="ver">1.0</span></h4><p>A quick surprise kill keeps the enemy's gear intact. A long fight wears it out.</p></div></div>
       <div class="card mod"><img class="pix" src="img/icons/traderseye.png" alt="" width="68" height="80"><div><h4>Trader's Eye <span class="ver">1.1</span></h4><p>Hover an item while trading: it says how this price compares with the average, in percent, and which trader offered you more before.</p></div></div>
       <div class="card mod"><img class="pix" src="img/icons/prices.png" alt="" width="69" height="80"><div><h4>Fair Prices <span class="ver">1.1</span></h4><p>Traders pay more for pelts and magic items, and carry more gold as your reputation in their town grows.</p></div></div>
     </div>
+    </div>
   </section>
 
   <section class="cat" id="social">
     <h3 class="cat-name">Social</h3>
     <p class="cat-line">Reasons to stay a while and talk to people.</p>
-    <article class="feature star flip">
+    <article class="feature star">
       <figure><video src="img/fair.mp4" poster="img/fair_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Three visitors wait at the striped fair stall in the camp, then goods are laid out in the Fair Stall window"></video><figcaption>Visitors at your stall, and goods laid out for them.</figcaption></figure>
       <div><h4><img class="mini pix" src="img/icons/fair.png" alt="" width="39" height="80">Caravan Fair <span class="ver">1.5</span></h4>
         <ul>
@@ -583,7 +606,7 @@ footer.band{padding-bottom:96px}
           <li>New visitors every day. Rain keeps most of them away, and a storm keeps all of them away.</li>
         </ul></div>
     </article>
-    <article class="feature star">
+    <article class="feature star flip">
       <figure><video src="img/dogs3.mp4" poster="img/dogs3_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="A tame dog named Ember sits, is petted, walks along with a red pack on his back, and fights a crawler beside his owner"></video><figcaption>Ember sits, gets petted, carries his pack, and fights beside his owner.</figcaption></figure>
       <div><h4>Dog Companion <span class="ver">1.3</span></h4>
         <ul>
@@ -595,7 +618,7 @@ footer.band{padding-bottom:96px}
           <li>Eight new breeds roam the towns, each dog with its own name. Two corgis, Rayssa and Holly, live at the Drunken Woodsman.</li>
         </ul></div>
     </article>
-    <article class="feature star flip">
+    <article class="feature star">
       <figure><video src="img/elves.mp4" poster="img/elves_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Runa fights hired thugs in the printing house at night, then Armuz the elf asks what should become of the letter she found"></video><figcaption>A night in the printing house, and a letter that is yours to burn or to give away.</figcaption></figure>
       <div><h4><img class="mini pix" src="img/icons/elves.png" alt="" width="24" height="80">The House of the Azure Thread <span class="ver">1.3</span></h4>
         <ul>
@@ -604,7 +627,7 @@ footer.band{padding-bottom:96px}
           <li>The town remembers. For days after, people talk about what happened there.</li>
         </ul></div>
     </article>
-    <article class="feature star plain flip">
+    <article class="feature star flip">
       <figure><video src="img/venemist3.mp4" poster="img/venemist3_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Venemist's stock with the Draught of Forgetting, then the potion is drunk and all ability points are back"></video><figcaption>His Draught of Forgetting: drink it, and every ability point comes back.</figcaption></figure>
       <div><h4><img class="mini pix" src="img/icons/venemist.png" alt="" width="37" height="80">Skill Reset <span class="ver">1.2</span></h4>
         <ul>
@@ -612,10 +635,12 @@ footer.band{padding-bottom:96px}
           <li>Now and then he has a Draught of Forgetting, which resets your skills.</li>
         </ul></div>
     </article>
+    <div class="low">
     <div class="grid">
       <div class="card mod"><img class="pix" src="img/icons/pets.png" alt="" width="46" height="80"><div><h4>Pet Animals <span class="ver">1.1</span></h4><p>Right click a friendly animal beside you and pet it: dogs, the cat, horses and the rest of the farmyard.</p></div></div>
       <div class="card mod"><img class="pix" src="img/icons/lute.png" alt="" width="54" height="80"><div><h4>Lute Strings <span class="ver">1.0</span></h4><p>The lute is played on its strings instead of piano keys. Click between the frets, or use the keyboard.</p></div></div>
       <div class="card mod"><img class="pix" src="img/talk/runa.webp" alt="" width="59" height="80" loading="lazy"><div><h4>Moving Portraits <span class="ver">1.0</span></h4><p>In conversations your own portrait talks, blinks and looks around. Made for Vexlit, Runa, Kryz and Janz.</p></div></div>
+    </div>
     </div>
   </section>
 
@@ -639,6 +664,7 @@ footer.band{padding-bottom:96px}
     <figure><div class="pen"><canvas data-turn="horse" role="img" aria-label="The saddled brown mare, turning through all eight directions"></canvas></div><figcaption>Your horse, following you</figcaption></figure>
   </div>
 </div>
+    <div class="low">
     <article class="feature star plain">
       <figure><video src="img/stats_zoom.mp4" poster="img/stats_zoom_poster.jpg" autoplay muted loop playsinline width="960" height="660" aria-label="Zoom on the block, dodge, crit, sanity and morale bars, then on the Dodge Chance tooltip"></video><figcaption>Block, dodge, crit, sanity and morale at a glance. Then hover a stat to see where every point comes from.</figcaption></figure>
       <div><h4><img class="mini pix" src="img/icons/stats.png" alt="" width="69" height="80">Combat Stats <span class="ver">1.8</span></h4>
@@ -660,6 +686,7 @@ footer.band{padding-bottom:96px}
     <div class="grid">
       <div class="card mod"><img class="pix" src="img/icons/skin.png" alt="" width="61" height="80"><div><h4>Right Click to Skin <span class="ver">1.0</span></h4><p>Right click a dead animal beside you and skin it, with the Butchering skill.</p></div></div>
       <div class="card mod"><img class="pix" src="img/icons/worn.png" alt="" width="52" height="80"><div><h4>Worn Item Names <span class="ver">1.1</span></h4><p>Common items on the ground below half durability show their name in grey. Magic items keep their color.</p></div></div>
+    </div>
     </div>
   </section>
 </div></section>
@@ -705,15 +732,15 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
 <section class="band" id="roadmap"><div class="wrap">
   <h2>What comes next</h2>
   <div class="road">
-    <div><b>Soon</b><span>Fixes for whatever you find in 1.21. <a href="#feedback">Tell me what breaks</a>.</span></div>
-    <div><b>Planned</b><span>Charging from the saddle, with the risk of a fall, a cart for the heavy loot, and a character builder, so you can make your own mercenary from the game's portraits and bodies.</span></div>
-    <div><b>Ideas</b><span>Playable instruments, and wood you can chop into planks.</span></div>
+    <div><b>Soon</b><span>Version 1.22: fixes from playing 1.21, four new skill pages, and Thor finds his voice. <a href="#feedback">Tell me what breaks</a>.</span></div>
+    <div><b>Planned</b><span>A cart for the heavy loot, and a character builder, so you can make your own mercenary from the game's portraits and bodies.</span></div>
+    <div><b>Ideas</b><span>Wood you can chop into planks, and rivers you can cross on horseback.</span></div>
     <div><b>Always</b><span>Keeping every mod working with each official update, including the coming Ancient Echoes changes to enchanting.</span></div>
   </div>
-  <h3 style="margin:36px 0 14px">A bigger plan, and one just built</h3>
+  <h3 style="margin:36px 0 14px">The skill pages</h3>
   <div class="chars">
     <div class="char" id="alchemy">
-      <h3>Field Brewing <span class="ver">here now, with Janz</span></h3>
+      <h3>Herbalism <span class="ver">here now, with Janz</span></h3>
       <p>Grind herbs in a mortar, brew a flask, throw it. No workbench needed: the skill opens a Potions page, like the game's crafting menu.</p>
       <ul>
         <li><b>Rotten Bomb:</b> rotten food and wormwood. Everyone near it throws up for a few turns.</li>
@@ -723,15 +750,16 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
       </ul>
       <p>The flask is magic glass, made with each brew and broken when thrown. What Janz brews cannot be sold, so it is a way to fight, not a way to get rich.</p>
     </div>
-    <div class="char" id="sabotage">
-      <h3>Sabotage <span class="ver">an idea, not built yet</span></h3>
-      <p>A skill tree for whoever wins the fight before it starts. The game has an empty page with this name. If the developers fill it, mine steps aside.</p>
+    <div class="char" id="pages">
+      <h3>Four new pages <span class="ver">coming with 1.22</span></h3>
+      <p>Fourteen skills each, on pages of their own. Any character can learn them, and the pages the game keeps for itself stay untouched.</p>
       <ul>
-        <li><b>Shadow:</b> roll past an enemy, or vanish in smoke when it goes wrong. The strike from behind is already here, as Backstab.</li>
-        <li><b>Trickery:</b> throw your voice to lure a guard, shut a door from across the room, or make two enemies blame each other.</li>
-        <li><b>Dirty work:</b> cut armour straps, fight inside smoke, make sleep darts and noisy traps.</li>
+        <li><b>Bard:</b> songs, tricks and illusions. Send a double into the fight, make two enemies blame each other, or put a room to sleep.</li>
+        <li><b>Riding:</b> gallop, charge, jump, fight with a spear from the saddle, and stay on the horse.</li>
+        <li><b>Hunt:</b> bait traps you can check days later, leather you tan and sew yourself, and ways to bring down something big.</li>
+        <li><b>Rogue:</b> hide in shadows, backstab, cut armour straps, vanish.</li>
       </ul>
-      <p>Which of these would you use first? <a href="#feedback">Tell me</a>.</p>
+      <p>Which would you learn first? <a href="#feedback">Tell me</a>.</p>
     </div>
   </div></div></section>
 
@@ -746,7 +774,7 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
       <select id="vote" name="vote">
         <option value="">No vote, just an idea</option>
         <option value="character_builder">Character builder</option>
-        <option value="horses">Charging on horseback, and a cart for the loot</option>
+        <option value="horses">A cart for the loot, and crossing rivers on horseback</option>
         <option value="instruments">Playable instruments</option>
         <option value="woodcutting">Chopping wood into planks</option>
         <option value="other">Something else</option>
@@ -806,6 +834,61 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
   <button type="button" class="lb-prev" aria-label="Previous picture">‹</button>
   <button type="button" class="lb-next" aria-label="Next picture">›</button>
 </dialog>
+<script>
+/* Long parts show their beginning and a Show more button. Without this script, and for search engines, everything is open. */
+{
+  const arrow = '<svg viewBox="0 0 12 12" width="14" height="14" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true"><path d="M1 3h2v1h1v1h1v1h2V5h1V4h1V3h2v2h-1v1H9v1H8v1H7v1H5V8H4V7H3V6H2V5H1z"/></svg>';
+  let n = 0;
+  const fold = (first, last, about) => {
+    if (!first) return;
+    const rest = document.createElement("div"), b = document.createElement("button"), text = document.createElement("span");
+    rest.className = "rest"; rest.id = "rest" + ++n; first.before(rest);
+    for (let e = first; e;) { const after = e === last ? null : e.nextElementSibling; rest.append(e); e = after; }
+    b.type = "button"; b.className = "more"; b.setAttribute("aria-controls", rest.id); b.append(text); b.insertAdjacentHTML("beforeend", arrow); rest.after(b);
+    const set = open => {
+      if (open) rest.removeAttribute("hidden"); else rest.setAttribute("hidden", "until-found");
+      b.setAttribute("aria-expanded", open); text.textContent = (open ? "Show less" : "Show more") + about;
+      rest.querySelectorAll("video[autoplay]").forEach(v => open ? v.play().catch(() => {}) : v.pause());
+    };
+    rest.openUp = () => set(true);
+    b.addEventListener("click", () => {
+      const open = b.getAttribute("aria-expanded") !== "true"; set(open);
+      if (!open) { const y = b.getBoundingClientRect(); if (y.top < 80 || y.bottom > innerHeight) b.scrollIntoView({ block: "center" }); }
+    });
+    rest.addEventListener("beforematch", () => set(true));
+    set(false);
+  };
+  // The five characters in one row; the details of one open under it
+  const cast = document.querySelector("#characters .chars"), sheets = [];
+  cast.classList.add("cast");
+  [...cast.children].forEach((c, i) => {
+    const who = c.querySelector(".who"), name = c.querySelector("h3").textContent.split(/[ ,]/)[0], words = who.lastElementChild;
+    const about = document.createElement("div"), left = document.createElement("div"), right = document.createElement("div"), b = document.createElement("button");
+    const parts = (c.classList.contains("wide") ? [...c.children].flatMap(d => [...d.children]) : [...c.children]).filter(e => e !== who);
+    left.append(...parts.filter(e => e.matches(".tip, .stage, a"))); right.append(...parts.filter(e => !e.matches(".tip, .stage, a")));
+    about.className = "about rest"; about.id = "about" + i; about.append(left, right);
+    c.className = "char mini"; c.replaceChildren(who); const voice = words.querySelector(".voice"); if (voice) words.append(voice);
+    b.type = "button"; b.className = "more"; b.setAttribute("aria-controls", about.id); b.innerHTML = "<span></span>" + arrow; c.append(b); c.after(about);
+    const set = open => {
+      if (open) sheets.forEach(s => s !== set && s(false));
+      if (open) about.removeAttribute("hidden"); else about.setAttribute("hidden", "until-found");
+      c.classList.toggle("open", open); b.setAttribute("aria-expanded", open); b.firstChild.textContent = open ? "Show less" : "Show more"; b.setAttribute("aria-label", (open ? "Show less about " : "Show more about ") + name);
+      about.querySelectorAll("video[autoplay]").forEach(v => open ? v.play().catch(() => {}) : v.pause());
+    };
+    sheets.push(set); about.openUp = () => set(true); about.addEventListener("beforematch", about.openUp);
+    b.addEventListener("click", () => { const y = b.getBoundingClientRect().top; set(b.getAttribute("aria-expanded") !== "true"); scrollBy({ top: b.getBoundingClientRect().top - y, behavior: "instant" }); });
+    set(false);
+  });
+  const letter = document.querySelectorAll("#letter blockquote > p");
+  fold(letter[1], letter[letter.length - 2], " of the letter");
+  // The highlights stay open; only the smaller things of each group fold away
+  document.querySelectorAll("#modules .cat").forEach(c => { const low = c.querySelector(":scope > .low"); fold(low, low, " in " + c.querySelector(".cat-name").textContent); });
+  fold(document.querySelector("#roadmap .road").nextElementSibling, null, " about the plans");
+  // A link to something folded away opens it first
+  const reach = () => { const e = location.hash.length > 1 && document.getElementById(location.hash.slice(1)), r = e && e.closest(".rest"); if (r) { r.openUp(); e.scrollIntoView(); } };
+  addEventListener("hashchange", reach); reach();
+}
+</script>
 <script>
 {
   const box = document.querySelector(".lb"), pic = box.querySelector("img"), cap = box.querySelector(".lb-cap"), count = box.querySelector(".lb-count"), stage = box.querySelector(".lb-stage");
@@ -902,10 +985,10 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
 </script>
 <div class="float"><a class="beer get" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.21.zip" data-get aria-label="Download Stoneshard Overhaul 1.21"><svg viewBox="0 0 14 14" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true" fill="#fff"><path d="M5 1h4v5h3v1h-1v1h-1v1h-1v1H8v1H6v-1H5V9H4V8H3V7H2V6h3zM1 11h2v1h8v-1h2v3H1z"/></svg>Download</a><a class="beer" href="https://buymeacoffee.com/xvart" target="_blank" rel="noopener"><svg viewBox="0 0 14 14" width="28" height="28" shape-rendering="crispEdges" aria-hidden="true"><rect x="3" y="0" width="5" height="1" fill="#2a1606"/><rect x="2" y="1" width="1" height="1" fill="#2a1606"/><rect x="3" y="1" width="5" height="1" fill="#fffaf0"/><rect x="8" y="1" width="2" height="1" fill="#2a1606"/><rect x="1" y="2" width="1" height="1" fill="#2a1606"/><rect x="2" y="2" width="8" height="1" fill="#fffaf0"/><rect x="10" y="2" width="1" height="1" fill="#2a1606"/><rect x="1" y="3" width="1" height="1" fill="#2a1606"/><rect x="2" y="3" width="1" height="1" fill="#fffaf0"/><rect x="3" y="3" width="1" height="1" fill="#e6d3ae"/><rect x="4" y="3" width="3" height="1" fill="#fffaf0"/><rect x="7" y="3" width="1" height="1" fill="#e6d3ae"/><rect x="8" y="3" width="2" height="1" fill="#fffaf0"/><rect x="10" y="3" width="1" height="1" fill="#2a1606"/><rect x="1" y="4" width="1" height="1" fill="#2a1606"/><rect x="2" y="4" width="2" height="1" fill="#fffaf0"/><rect x="4" y="4" width="1" height="1" fill="#d9780f"/><rect x="5" y="4" width="2" height="1" fill="#fffaf0"/><rect x="7" y="4" width="1" height="1" fill="#d9780f"/><rect x="8" y="4" width="2" height="1" fill="#fffaf0"/><rect x="10" y="4" width="3" height="1" fill="#2a1606"/><rect x="1" y="5" width="1" height="1" fill="#2a1606"/><rect x="2" y="5" width="1" height="1" fill="#d9780f"/><rect x="3" y="5" width="1" height="1" fill="#ffb84d"/><rect x="4" y="5" width="2" height="1" fill="#d9780f"/><rect x="6" y="5" width="1" height="1" fill="#fffaf0"/><rect x="7" y="5" width="2" height="1" fill="#d9780f"/><rect x="9" y="5" width="1" height="1" fill="#a9540a"/><rect x="10" y="5" width="1" height="1" fill="#2a1606"/><rect x="11" y="5" width="2" height="1" fill="#fffaf0"/><rect x="13" y="5" width="1" height="1" fill="#2a1606"/><rect x="1" y="6" width="1" height="1" fill="#2a1606"/><rect x="2" y="6" width="1" height="1" fill="#d9780f"/><rect x="3" y="6" width="1" height="1" fill="#ffb84d"/><rect x="4" y="6" width="5" height="1" fill="#d9780f"/><rect x="9" y="6" width="1" height="1" fill="#a9540a"/><rect x="10" y="6" width="2" height="1" fill="#2a1606"/><rect x="12" y="6" width="1" height="1" fill="#fffaf0"/><rect x="13" y="6" width="1" height="1" fill="#2a1606"/><rect x="1" y="7" width="1" height="1" fill="#2a1606"/><rect x="2" y="7" width="1" height="1" fill="#d9780f"/><rect x="3" y="7" width="1" height="1" fill="#ffb84d"/><rect x="4" y="7" width="5" height="1" fill="#d9780f"/><rect x="9" y="7" width="1" height="1" fill="#a9540a"/><rect x="10" y="7" width="2" height="1" fill="#2a1606"/><rect x="12" y="7" width="1" height="1" fill="#fffaf0"/><rect x="13" y="7" width="1" height="1" fill="#2a1606"/><rect x="1" y="8" width="1" height="1" fill="#2a1606"/><rect x="2" y="8" width="1" height="1" fill="#d9780f"/><rect x="3" y="8" width="1" height="1" fill="#ffb84d"/><rect x="4" y="8" width="5" height="1" fill="#d9780f"/><rect x="9" y="8" width="1" height="1" fill="#a9540a"/><rect x="10" y="8" width="2" height="1" fill="#2a1606"/><rect x="12" y="8" width="1" height="1" fill="#fffaf0"/><rect x="13" y="8" width="1" height="1" fill="#2a1606"/><rect x="1" y="9" width="1" height="1" fill="#2a1606"/><rect x="2" y="9" width="1" height="1" fill="#d9780f"/><rect x="3" y="9" width="1" height="1" fill="#ffb84d"/><rect x="4" y="9" width="5" height="1" fill="#d9780f"/><rect x="9" y="9" width="1" height="1" fill="#a9540a"/><rect x="10" y="9" width="2" height="1" fill="#2a1606"/><rect x="12" y="9" width="1" height="1" fill="#fffaf0"/><rect x="13" y="9" width="1" height="1" fill="#2a1606"/><rect x="1" y="10" width="1" height="1" fill="#2a1606"/><rect x="2" y="10" width="1" height="1" fill="#d9780f"/><rect x="3" y="10" width="1" height="1" fill="#ffb84d"/><rect x="4" y="10" width="5" height="1" fill="#d9780f"/><rect x="9" y="10" width="1" height="1" fill="#a9540a"/><rect x="10" y="10" width="1" height="1" fill="#2a1606"/><rect x="11" y="10" width="2" height="1" fill="#fffaf0"/><rect x="13" y="10" width="1" height="1" fill="#2a1606"/><rect x="1" y="11" width="1" height="1" fill="#2a1606"/><rect x="2" y="11" width="1" height="1" fill="#d9780f"/><rect x="3" y="11" width="1" height="1" fill="#ffb84d"/><rect x="4" y="11" width="5" height="1" fill="#d9780f"/><rect x="9" y="11" width="1" height="1" fill="#a9540a"/><rect x="10" y="11" width="3" height="1" fill="#2a1606"/><rect x="1" y="12" width="1" height="1" fill="#2a1606"/><rect x="2" y="12" width="8" height="1" fill="#a9540a"/><rect x="10" y="12" width="1" height="1" fill="#2a1606"/><rect x="2" y="13" width="8" height="1" fill="#2a1606"/></svg>Buy me a beer</a></div>
 <script>
-/* The floating Download waits until the big button is out of view; the beer waits until the modules have been read. */
+/* The beer is always in the corner. The download joins it whenever the big one at the top is out of view. */
 {
-  const [get, beer] = document.querySelectorAll('.float .beer'), big = document.getElementById('heroGet'), after = document.getElementById('directions');
-  const show = () => { get.classList.toggle('off', big.getBoundingClientRect().bottom > 60); beer.classList.toggle('off', after.getBoundingClientRect().top > innerHeight * .7); };
+  const get = document.querySelector('.float .get'), top = document.getElementById('heroGet');
+  const show = () => { const r = top.getBoundingClientRect(); get.classList.toggle('off', r.bottom > 60 && r.bottom <= innerHeight); };
   addEventListener('scroll', show, { passive: true }); addEventListener('resize', show); show();
 }
 </script>
@@ -961,7 +1044,7 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
   player.addEventListener("ended", stop); player.addEventListener("error", stop);
   document.querySelectorAll("[data-voice]").forEach(b => b.addEventListener("click", () => {
     const same = now === b; player.pause(); stop(); if (same) return;
-    const who = b.dataset.voice; next[who] = (next[who] || 0) % 3 + 1;
+    const who = b.dataset.voice; next[who] = (next[who] || 0) % (b.dataset.lines || 3) + 1;
     player.src = "img/talk/" + who + "_" + next[who] + ".mp3?3";
     now = b; b.classList.add("playing"); player.play().catch(stop);
   }));
